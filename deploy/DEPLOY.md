@@ -4,6 +4,8 @@ Yeh guide batati hai ke is app ko internet par kaise live karein taake doosre lo
 
 **Aap ka maqsad:** koi bhi apne mobile mein kuch install kiye baghair, sirf Chrome khol kar link par jaye aur fatawa download kar le. Us ke liye sirf ek **public HTTPS link** chahiye — bas.
 
+> **Naya (aur aasan) raasta:** agar aap ke paas cPanel hai aur Node.js nahi hai, to **pure PHP version** istemal karein: `deploy/fatwaqa-php-cpanel.tar.gz` + `deploy/CPANEL_PHP.md`. Isme Node, Composer, qpdf, SSH — kuch bhi nahi chahiye. Neeche wali VPS/Oracle guide un logon ke liye hai jo apna server chalana chahte hain.
+
 ---
 
 # 0. Pehle yeh samajh lein: Netlify / InfinityFree kyun nahi chalenge
@@ -29,6 +31,7 @@ Yani woh platforms **is app ko host nahi kar sakte** — chahe kitni koshish kar
 | **Render.com** (Docker) | Haan, card nahi chahiye | 0.1 CPU / 512 MB | temporary | 15 min idle ke baad **so jata hai** | ⭐ Bohat aasan (sirf clicks) |
 | **Koyeb** | Haan | 0.1 vCPU / 512 MB | 2 GB temporary | 1 ghante baad so jata hai | Aasan |
 | **Oracle Cloud Always Free** | Haan, hamesha ke liye | **2 CPU / 12 GB** | **200 GB** | **Haan, kabhi nahi sota** | Darmiyan (card + 3 commands) |
+| **Apna cPanel** (agar Node.js support ho) | Hosting ka hissa | 512 MB–1 GB | hosting ka | Haan | Aasan — [`CPANEL.md`](CPANEL.md) |
 | **Google Cloud Run** | Free tier | 1 CPU / 512 MB | temporary | scale-to-zero | Card chahiye |
 | VPS (Hetzner/DigitalOcean) | Nahi (~$4–6/mo) | 2 CPU / 2–4 GB | 40 GB | Haan | Darmiyan |
 
@@ -172,6 +175,79 @@ cd /opt/fatwaqa
 sudo bash deploy/oracle-setup.sh fatwa.yourdomain.com
 ```
 
+> Script khud: Node.js 22 + qpdf install karta hai, `fatwa` user banata hai, systemd service (`fatwaqa.service`) start karti hai, Caddy se HTTPS laga deti hai, aur akhir mein health check karti hai.
+
+---
+
+### D5a. File transfer ke liye (phone se — Termux mein)
+
+Aap ke phone par is waqt **is tarah install** honi chahiye:
+
+```bash
+pkg update && pkg upgrade
+pkg install openssh rsync
+```
+
+Phir SSH key generate karke server par daalein (key save kar lena):
+
+```bash
+# phone se:
+mkdir -p ~/.ssh
+ssh-keygen -t ed25519 -f ~/.ssh/oracle_fatwaqa -N ""
+cat ~/.ssh/oracle_fatwaqa.pub
+# woh public key copy karein
+```
+
+Server par:
+
+```bash
+ssh ubuntu@YOUR_SERVER_IP
+mkdir -p ~/.ssh && echo "PUBLIC_KEY_HERE" >> ~/.ssh/authorized_keys && chmod 700 ~/.ssh && chmod 600 ~/.ssh/authorized_keys
+```
+
+Phir project copy karein:
+
+```bash
+# phone se (Termux mein), /opt/fatwaqa mein
+rsync -av --exclude node_modules --exclude output ~/projects/fatwaqa/ ubuntu@YOUR_SERVER_IP:/opt/
+
+# ya scp se:
+scp -r ~/projects/fatwaqa ubuntu@YOUR_SERVER_IP:/opt/
+```
+
+Check:
+
+```bash
+ls /opt/fatwaqa && cat /opt/fatwaqa/data/catalog.json | head -c 200
+```
+
+---
+
+### D5b. App build without npm (agar nahi ho paaye)
+
+Agar `npm install` fail ho (rare), to `data/catalog.json` bhejein aur `node cli.js serve` karne se pehle sirf catalog verify karein:
+
+```bash
+ls -la /opt/fatwaqa/data/
+```
+
+---
+
+### D5c. Agar Caddy install fail ho
+
+```bash
+sudo apt install -y debian-keyring debian-archive-keyring apt-transport-https
+curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/gpg.key' | gpg --dearmor -o /usr/share/keyrings/caddy-stable-archive-keyring.gpg
+curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/debian.deb.txt' | tee /etc/apt/sources.list.d/caddy-stable.list
+sudo apt-get update
+sudo apt-get install -y caddy
+sudo systemctl restart caddy
+```
+
+---
+
+### D6. Domain jorein
+
 Yeh script khud:
 
 - Node.js 22 + `qpdf` install karti hai
@@ -216,6 +292,7 @@ cd /opt/fatwaqa && git pull && npm install --omit=dev && systemctl restart fatwa
 |---|---|---|---|
 | **0.2 Render** | Free | Bohat aasan | Abhi shuru karna, chand log |
 | **0.3 Oracle Always Free** | Free | Darmiyan | **Public, 24/7 — recommended** |
+| **cPanel** (apni hosting) | Hosting ka hissa | Aasan | Agar "Setup Node.js App" mojood ho — [`CPANEL.md`](CPANEL.md) |
 | **A. Cloudflare Tunnel** (phone/PC se) | Free | Aasan | Apne phone se test |
 | **B. VPS + Domain + Caddy** | ~$4–6/month | Darmiyan | Paid, behtareen speed |
 | **C. Docker** (VPS par) | VPS jitna | Darmiyan | Docker pasand ho |
