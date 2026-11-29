@@ -1,0 +1,28 @@
+# Render.com — free Docker deploy
+#
+# 1) GitHub par files upload karein — data/catalog.json bhi zaroori hai
+#    (web upload se, ya:  git add -f data/catalog.json)
+# 2) render.com -> New -> Blueprint -> repo select -> Apply
+# 3) 5-10 minute baad https://fatwaqa-xxxx.onrender.com tayyar
+#
+# Note: Render free = 0.1 CPU / 512 MB RAM, 15 min idle ke baad sleep (~1 min wake),
+# ephemeral disk. Chhoti selections (10-50 fatwe) ke liye theek hai.
+# Poora 16 GB archive Render par nahi banega — us ke liye Oracle/VPS.
+
+services:
+  - type: web
+    name: fatwaqa
+    runtime: docker
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/status
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      # download na hui PDF 6 ghante baad delete (free disk chhoti hai)
+      - key: OUTPUT_TTL_HOURS
+        value: "6"
