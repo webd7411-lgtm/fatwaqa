@@ -192,9 +192,10 @@ async function cmdDownload(args) {
 
 async function cmdServe(args) {
   const { startServer } = require('./server');
-  // hosting (Render / Docker / VPS) PORT aur HOST env se deti hai
+  // hosting (Render / cPanel / Docker / VPS) PORT aur HOST env se deti hai.
+  // cPanel/Passenger PORT mein unix socket path deta hai — startServer usay bhi samajhta hai.
   await startServer({
-    port: Number(args.port) || Number(process.env.PORT) || 8080,
+    port: args.port || process.env.PORT || 8080,
     host: args.host || process.env.HOST || '127.0.0.1',
   });
 }
