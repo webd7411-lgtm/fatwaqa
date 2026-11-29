@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b586c" />
+  <meta name="color-scheme" content="light" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="فتویٰ آرکائیور" />
+  <meta name="description" content="fatwaqa.com کے فتاویٰ ڈاؤن لوڈ کر کے ایک PDF بنائیں" />
+  <title>فتویٰ آرکائیور — fatwaqa.com</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">فتویٰ</div>
+      <div class="brandtext">
+        <h1>فتویٰ آرکائیور</h1>
+        <p>fatwaqa.com کے فتاویٰ ڈاؤن لوڈ کر کے ایک PDF بنائیں</p>
+      </div>
+    </div>
+    <div class="meta" id="meta">لوڈ ہو رہا ہے…</div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="کیٹیگریز">
+      <div class="side-head">
+        <h3>کیٹیگریز</h3>
+        <div class="side-tools">
+          <button id="reloadCatalog" class="linkbtn" title="Catalog دوبارہ لوڈ کریں" aria-label="Catalog دوبارہ لوڈ کریں">↻</button>
+          <button id="closeCats" class="linkbtn sheet-only" title="بند کریں" aria-label="بند کریں">✕</button>
+        </div>
+      </div>
+      <div id="cats" class="cats"></div>
+      <div class="sheet-meta" id="meta2"></div>
+    </aside>
+
+    <main class="main">
+      <section class="controls">
+        <div class="searchwrap">
+          <span class="searchicon" aria-hidden="true">⌕</span>
+          <input id="q" type="search" placeholder="عنوان یا لنک سے تلاش کریں…" autocomplete="off" enterkeyhint="search" />
+        </div>
+        <div class="filterrow">
+          <button id="catBtn" class="chip" type="button" aria-haspopup="dialog" aria-expanded="false">
+            <span class="chip-ico" aria-hidden="true">🗂</span>
+            <span id="catLabel">تمام فتاویٰ</span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <button id="toggleUrl" class="chip" type="button" aria-expanded="false">
+            <span class="chip-ico" aria-hidden="true">🔗</span> لنک
+          </button>
+        </div>
+        <div class="urlwrap" id="urlRow">
+          <input id="urlInput" type="url" placeholder="کسی مخصوص فتویٰ کا لنک یہاں لگائیں…" autocomplete="off" inputmode="url" />
+          <button id="addUrl" class="btn ghost">شامل کریں</button>
+        </div>
+      </section>
+
+      <div class="toolbar">
+        <div id="resultInfo" class="resultinfo"></div>
+        <div class="actions">
+          <button id="selectAll" class="btn ghost small">سب منتخب کریں</button>
+          <button id="clearSel" class="btn ghost small">انتخاب ختم</button>
+        </div>
+      </div>
+
+      <div id="list" class="list"></div>
+      <div id="pager" class="pager"></div>
+      <footer class="foot">
+        مواد کا حق <strong>دارالافتاء اہلسنت (دعوتِ اسلامی)</strong> کے پاس ہے۔ یہ ٹول صرف ذاتی/آف لائن مطالعے کے لیے ہے۔
+      </footer>
+    </main>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+
+  <div class="selbar" id="selbar">
+    <button class="selinfo" id="selToggle" type="button" aria-expanded="false">
+      <span class="selnum"><strong id="selCount">0</strong> منتخب</span>
+      <span id="selSize" class="muted"></span>
+      <span class="caret" aria-hidden="true">▴</span>
+    </button>
+    <div class="buildbox" id="buildbox">
+      <div class="optrow">
+        <label class="radio"><input type="radio" name="mode" value="single" checked /> ایک PDF</label>
+        <label class="radio"><input type="radio" name="mode" value="per-category" /> ہر کیٹیگری الگ PDF</label>
+      </div>
+      <div class="optrow">
+        <label class="radio" title="ہر صفحہ A4 سائز میں فٹ ہو جائے گا"><input type="checkbox" id="uniform" checked /> تمام صفحات A4</label>
+        <input id="fname" class="fname" value="fatawa" placeholder="فائل کا نام" />
+      </div>
+    </div>
+    <button id="build" class="btn primary">PDF بنائیں</button>
+  </div>
+
+  <div id="jobPanel" class="job hidden" role="status" aria-live="polite">
+    <div class="job-head">
+      <strong id="jobTitle">PDF تیار ہو رہی ہے…</strong>
+      <button id="jobClose" class="linkbtn" title="بند کریں" aria-label="بند کریں">✕</button>
+    </div>
+    <div class="bar"><div id="barFill" class="barfill"></div></div>
+    <div id="jobStatus" class="jobstatus"></div>
+    <div id="jobOutputs" class="joboutputs"></div>
+    <div id="jobErrors" class="joberrors"></div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
