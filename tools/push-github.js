@@ -28,6 +28,7 @@ const ROOT = path.join(__dirname, '..');
 const ROOT_FILES = [
   'cli.js',
   'server.js',
+  'app.js',
   'package.json',
   'render.yaml',
   'start.sh',
@@ -36,7 +37,7 @@ const ROOT_FILES = [
   '.dockerignore',
 ];
 
-const DIRS = ['lib', 'public', 'deploy', 'tools'];
+const DIRS = ['lib', 'public', 'deploy', 'tools', 'php'];
 
 const EXTRA_FILES = ['data/catalog.json'];
 
