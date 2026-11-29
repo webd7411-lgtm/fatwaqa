@@ -1,0 +1,8 @@
+# FatwaQA Archiver
+#
+# Default: search engines se chhupaya gaya hai (copyright material).
+# Agar aap chahte hain ke Google par bhi aaye, to neeche wali
+# "Disallow: /" line hata dein.
+
+User-agent: *
+Disallow: /
