@@ -1,0 +1,24 @@
+services:
+  fatwaqa:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: fatwaqa:latest
+    container_name: fatwaqa
+    restart: unless-stopped
+    ports:
+      # sirf localhost par — Caddy/Nginx iske aage lagega
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ../data:/app/data
+      - ../output:/app/output
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: "8080"
+      OUTPUT_TTL_HOURS: "24"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
