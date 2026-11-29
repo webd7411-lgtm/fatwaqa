@@ -323,6 +323,38 @@ async function handler(req, res) {
     return sendJson(res, 200, { ok: true, job: publicJob(job) });
   }
 
+  if (pathname === '/api/pending' && req.method === 'GET') {
+    const ttl = OUTPUT_TTL_HOURS * 3600 * 1000;
+    const now = Date.now();
+    const items = [];
+    for (const job of jobs.values()) {
+      const outputs = job.outputs || [];
+      outputs.forEach((o, index) => {
+        const downloaded = Boolean(o.downloaded) || !fs.existsSync(o.path);
+        if (downloaded) return;
+        let mtime;
+        try {
+          mtime = fs.statSync(o.path).mtimeMs;
+        } catch (_) {
+          return;
+        }
+        items.push({
+          jobId: job.id,
+          index,
+          name: o.name,
+          pages: o.pages,
+          bytes: o.bytes,
+          items: o.items,
+          category: o.category,
+          url: `/api/jobs/${job.id}/download/${index}`,
+          expiresAt: new Date(mtime + ttl).toISOString(),
+          remainingMs: Math.max(0, mtime + ttl - now),
+        });
+      });
+    }
+    return sendJson(res, 200, { ok: true, items });
+  }
+
   const jobMatch = pathname.match(/^\/api\/jobs\/([^/]+)$/);
   if (jobMatch && req.method === 'GET') {
     const job = jobs.get(jobMatch[1]);
@@ -348,6 +380,17 @@ async function handler(req, res) {
   res.end('Not found');
 }
 
+/**
+ * PORT numeric ho to TCP port, warna Passenger/cPanel ka unix socket path.
+ */
+function resolveListen(portRaw, hostRaw) {
+  const raw = portRaw === undefined || portRaw === null || portRaw === '' ? 8080 : portRaw;
+  if (typeof raw === 'number' || /^\d+$/.test(String(raw))) {
+    return { port: Number(raw), host: hostRaw || '127.0.0.1' };
+  }
+  return { socketPath: String(raw) };
+}
+
 function startServer({ port = 8080, host = '127.0.0.1' } = {}) {
   ensureDataDir();
   fs.mkdirSync(OUTPUT_DIR, { recursive: true });
@@ -362,12 +405,18 @@ function startServer({ port = 8080, host = '127.0.0.1' } = {}) {
     });
   });
 
+  const target = resolveListen(port, host);
+
   return new Promise((resolve) => {
-    server.listen(port, host, () => {
-      console.log(`FatwaQA Archiver chal raha hai: http://${host}:${port}`);
-      console.log('Band karne ke liye Ctrl+C dabayein.');
+    const done = () => {
+      const where = target.socketPath ? `socket ${target.socketPath}` : `http://${target.host}:${target.port}`;
+      console.log(`FatwaQA Archiver chal raha hai: ${where}`);
+      if (!target.socketPath) console.log('Band karne ke liye Ctrl+C dabayein.');
       resolve(server);
-    });
+    };
+
+    if (target.socketPath) server.listen(target.socketPath, done);
+    else server.listen(target.port, target.host, done);
   });
 }
 
@@ -380,9 +429,9 @@ if (require.main === module) {
   });
 
   startServer({
-    port: Number(process.env.PORT) || 8080,
+    port: process.env.PORT || 8080,
     host: process.env.HOST || '127.0.0.1',
   });
 }
 
-module.exports = { startServer };
+module.exports = { startServer, resolveListen };
