@@ -16,7 +16,7 @@ RUN npm install --omit=dev
 
 COPY lib ./lib
 COPY public ./public
-COPY cli.js server.js ./
+COPY cli.js server.js app.js ./
 COPY data/catalog.json ./data/catalog.json
 
 RUN mkdir -p output data/tmp \
