@@ -117,6 +117,7 @@ Tayyar config files:
 |---|---|
 | `render.yaml` | **Render.com — free Docker deploy (sirf clicks)** |
 | `deploy/oracle-setup.sh` | **Oracle Cloud free server — ek command install** |
+| `deploy/CPANEL.md` | **cPanel (shared hosting) par live karna** |
 | `deploy/fatwaqa.service` | systemd — server 24/7 chalayega |
 | `deploy/Caddyfile` | Caddy — automatic HTTPS |
 | `deploy/nginx.conf` | Nginx + Certbot alternative |
@@ -128,8 +129,9 @@ Chhota khulasa:
 1. **Sab se aasan (free, koi command nahi):** Render.com — GitHub par files upload karein, Render Blueprint se deploy, link tayyar. (512 MB RAM, 15 min baad sleep.)
 2. **Behtar (free, 24/7, 200 GB):** Oracle Cloud Always Free — 2 CPU / 12 GB RAM; `sudo bash deploy/oracle-setup.sh fatwa.yourdomain.com`.
 3. **Netlify / InfinityFree / Vercel kaam nahi karenge** — woh static hosting hain, Node.js + `qpdf` nahi chala sakte.
-4. **Security:** public karne se pehle basic auth ya Cloudflare Access lagayein.
-4. **Legal:** material دعوتِ اسلامی کا hai — public karne se pehle ijazat lein, ads na lagayein.
+4. **cPanel** par bhi chal sakti hai — agar "Setup Node.js App" mojood ho: [`deploy/CPANEL.md`](deploy/CPANEL.md). `qpdf` na ho to app khud pdf-lib se merge kar leti hai.
+5. **Security:** public karne se pehle basic auth ya Cloudflare Access lagayein.
+6. **Legal:** material دعوتِ اسلامی کا hai — public karne se pehle ijazat lein, ads na lagayein.
 
 ---
 
@@ -188,6 +190,24 @@ Site par taqreeban **14,000 fatwe** hain. Sample ke mutabiq average file ~1.1 MB
 - Chhoti selections (kuch so fatwe) phone par bhi ban sakti hain.
 - Poora archive banane ke liye PC/laptop ya khaali SD card istemal karein.
 - Job shuru hone se pehle free space check hoti hai; kam ho to warning aati hai.
+
+---
+
+## cPanel / Pure PHP version (Node.js ke bina)
+
+Agar aap ke cPanel me Node.js nahi hai, to `php/` folder wala backend istemal karein:
+
+- Ready package: `deploy/fatwaqa-php-cpanel.tar.gz`
+- Upload wali guide: `deploy/CPANEL_PHP.md`
+- **GitHub → cPanel terminal clone:** `deploy/CPANEL_GIT.md`
+- GitHub push tool: `tools/push-github-php.js` (repo root = cPanel document root)
+- Source: `php/index.php`, `php/lib/*`
+
+Ye version **sirf PHP 8+** par chalta hai. `curl`, `json`, `mbstring` extensions chahiye; `gd` sirf PNG fatwon ke liye optional hai. Na Composer, na npm, na qpdf, na SSH/exec, na cron.
+
+UI bilkul wohi hai (`public/`), API bhi wohi (`/api/status`, `/api/catalog`, `/api/fatwa`, `/api/jobs`, `/api/pending`). Har poll par 2 fatwe process hote hain, is liye progress bhi dikhta hai aur shared hosting ka `max_execution_time` bhi cross nahi hota.
+
+Test result: 3 PDF fatwe → 8 pages A4, merge 0.36s; JPG fatwa → A4 PDF; qpdf check clean; download ke baad server se file delete.
 
 ---
 
