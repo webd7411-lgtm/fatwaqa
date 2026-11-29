@@ -1,0 +1,7 @@
+node_modules/
+output/
+*.log
+
+# data/ ka sirf catalog.json GitHub par jata hai (Render/Docker build ke liye zaroori)
+data/*
+!data/catalog.json
