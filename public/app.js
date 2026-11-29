@@ -329,6 +329,9 @@ function renderJob() {
   let status =
     `${phaseNames[job.phase] || job.phase} — ${job.done}/${job.total}` +
     (job.failed ? `، ناکام ${job.failed}` : '') +
+    (job.fallbacks && job.fallbacks.length
+      ? `، صفحے سے تیار ${job.fallbacks.length}`
+      : '') +
     (job.bytes ? `، ${fmtBytes(job.bytes)}` : '') +
     (job.current && job.status === 'running' ? `\n${job.current}` : '') +
     (job.error ? `\n${job.error}` : '');
