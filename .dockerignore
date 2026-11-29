@@ -1,0 +1,12 @@
+node_modules
+output
+tmp
+*.log
+.git
+.gitignore
+README.md
+deploy/DEPLOY.md
+
+# data/ folder ka sirf catalog.json image mein jata hai
+data/*
+!data/catalog.json
