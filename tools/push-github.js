@@ -25,52 +25,31 @@ const path = require('path');
 const API = 'https://api.github.com';
 const ROOT = path.join(__dirname, '..');
 
-const ROOT_FILES = [
-  'cli.js',
-  'server.js',
-  'app.js',
-  'package.json',
-  'render.yaml',
-  'start.sh',
-  'README.md',
-  '.gitignore',
-  '.dockerignore',
-];
-
-const DIRS = ['lib', 'public', 'deploy', 'tools', 'php'];
-
-const EXTRA_FILES = ['data/catalog.json'];
-
-const SKIP_NAMES = new Set(['node_modules', 'output', '.git', 'tmp']);
+// Har file push karein (koi naya/badla hua file chhoot na jaye).
+// Sirf temporary/generated cheezein chhodtein hain.
+const SKIP_DIRS = new Set(['node_modules', 'output', '.git', 'tmp', '.opencode']);
+const SKIP_NAMES = new Set(['server.log']);
 const SKIP_EXT = new Set(['.log']);
 
 function collect() {
   const files = [];
 
-  for (const name of ROOT_FILES) {
-    const abs = path.join(ROOT, name);
-    if (fs.existsSync(abs) && fs.statSync(abs).isFile()) files.push(name);
-  }
-
-  for (const rel of EXTRA_FILES) {
-    const abs = path.join(ROOT, rel);
-    if (fs.existsSync(abs) && fs.statSync(abs).isFile()) files.push(rel);
-  }
-
   const walk = (dirRel) => {
-    const abs = path.join(ROOT, dirRel);
+    const abs = dirRel ? path.join(ROOT, dirRel) : ROOT;
     if (!fs.existsSync(abs)) return;
     for (const entry of fs.readdirSync(abs, { withFileTypes: true })) {
-      if (SKIP_NAMES.has(entry.name)) continue;
-      if (SKIP_EXT.has(path.extname(entry.name))) continue;
-      const rel = path.join(dirRel, entry.name).split(path.sep).join('/');
-      if (entry.isDirectory()) walk(rel);
-      else if (entry.isFile()) files.push(rel);
+      const rel = dirRel ? dirRel + '/' + entry.name : entry.name;
+      if (entry.isDirectory()) {
+        if (SKIP_DIRS.has(entry.name)) continue;
+        walk(rel);
+      } else if (entry.isFile()) {
+        if (SKIP_NAMES.has(entry.name) || SKIP_EXT.has(path.extname(entry.name))) continue;
+        files.push(rel);
+      }
     }
   };
 
-  for (const dir of DIRS) walk(dir);
-
+  walk('');
   return [...new Set(files)].sort();
 }
 
