@@ -198,6 +198,7 @@ function createJob({ urls, mode, name, catalog, uniform = true }) {
       job.phase = 'done';
       job.outputs = result.outputs;
       job.errors = result.errors;
+      job.fallbacks = result.fallbacks || [];
       job.failed = result.errors.length;
       job.done = result.done;
       job.bytes = result.bytes;
@@ -234,6 +235,7 @@ function publicJob(job) {
       downloaded: Boolean(o.downloaded) || !fs.existsSync(o.path),
     })),
     errors: (job.errors || []).slice(-20),
+    fallbacks: (job.fallbacks || []).slice(-20),
     error: job.error,
     startedAt: job.startedAt,
     updatedAt: job.updatedAt,
