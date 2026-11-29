@@ -1,0 +1,34 @@
+# /etc/caddy/Caddyfile
+#
+# 1) fatwa.yourdomain.com ko apne domain se badal dein
+# 2) Caddy khud HTTPS (Let's Encrypt) le lega
+# 3) Agar sirf apne liye rakhna hai to basic_auth wali lines un-comment karein
+
+fatwa.yourdomain.com {
+	encode zstd gzip
+
+	# --- optional: password lagana ---
+	# basic_auth {
+	# 	admin $2a$14$REPLACE_WITH_OUTPUT_OF_caddy_hash_password
+	# }
+
+	reverse_proxy 127.0.0.1:8080 {
+		transport http {
+			read_timeout 10m
+			write_timeout 10m
+		}
+	}
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options SAMEORIGIN
+	}
+
+	log {
+		output file /var/log/caddy/fatwaqa.log {
+			roll_size 20mb
+			roll_keep 5
+		}
+	}
+}
