@@ -1,0 +1,34 @@
+[Unit]
+Description=FatwaQA Archiver (fatwaqa.com PDF builder)
+Documentation=file:///opt/fatwaqa/deploy/DEPLOY.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=fatwa
+Group=fatwa
+WorkingDirectory=/opt/fatwaqa
+
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=8080
+# download na hui PDF itne ghante baad delete (default 24)
+Environment=OUTPUT_TTL_HOURS=24
+
+ExecStart=/usr/bin/node cli.js serve
+
+Restart=always
+RestartSec=3
+
+# security
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/fatwaqa/data /opt/fatwaqa/output
+
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target
