@@ -14,6 +14,7 @@ const state = {
   job: null,
   timer: null,
   freeBytes: null,
+  pending: [],
 };
 
 const AVG_ITEM_BYTES = 1.15 * 1024 * 1024;
@@ -299,6 +300,7 @@ function pollJob() {
       if (data.job.status === 'done' || data.job.status === 'error') {
         clearInterval(state.timer);
         renderSelection();
+        loadPending();
       }
     } catch (_) {
       /* ignore */
@@ -355,6 +357,41 @@ function renderJob() {
   $('#jobErrors').innerHTML = (job.errors || [])
     .slice(-6)
     .map((e) => `<div>${esc(e.title || e.url || e.group || '')}: ${esc(e.error)}</div>`)
+    .join('');
+}
+
+async function loadPending() {
+  try {
+    const res = await fetch('/api/pending');
+    const data = await res.json();
+    if (data.ok) {
+      state.pending = data.items || [];
+      renderPending();
+    }
+  } catch (_) {
+    /* ignore */
+  }
+}
+
+function renderPending() {
+  const panel = $('#pendingPanel');
+  const items = state.pending || [];
+  if (!items.length) {
+    panel.classList.add('hidden');
+    return;
+  }
+  panel.classList.remove('hidden');
+  const hrs = (ms) => Math.max(0, Math.round(ms / 3600000));
+  $('#pendingStatus').textContent =
+    `${items.length} فائلیں باقی — ڈاؤن لوڈ مکمل ہوتے ہی حذف ہو جائیں گی۔ (TTL 24h)`;
+  $('#pendingList').innerHTML = items
+    .map(
+      (it) =>
+        `<a href="${it.url}" data-job="${it.jobId}" data-index="${it.index}">
+          <span>${esc(it.name)}</span>
+          <span>${it.pages} صفحات · ${fmtBytes(it.bytes)} · ~${hrs(it.remainingMs)}h باقی</span>
+        </a>`
+    )
     .join('');
 }
 
@@ -483,10 +520,26 @@ function bind() {
         if (data.ok) {
           state.job = data.job;
           renderJob();
+          loadPending();
         }
       } catch (_) {
         /* ignore */
       }
+    }, 2000);
+  });
+
+  $('#pendingRefresh').addEventListener('click', () => loadPending());
+
+  $('#pendingList').addEventListener('click', (e) => {
+    const link = e.target.closest('a[data-job]');
+    if (!link) return;
+    link.classList.add('downloading');
+    toast('ڈاؤن لوڈ شروع — مکمل ہونے پر حذف ہو جائے گی');
+    let tries = 0;
+    const timer = setInterval(async () => {
+      tries += 1;
+      if (tries > 15) return clearInterval(timer);
+      await loadPending();
     }, 2000);
   });
 
@@ -507,6 +560,7 @@ async function init() {
   bind();
   await loadStatus();
   await loadCatalog();
+  await loadPending();
   registerServiceWorker();
 }
 
