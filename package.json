@@ -1,0 +1,16 @@
+{
+  "name": "fatwaqa-archiver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "fatwaqa.com ke fatawa download karke ek ya category-wise PDF banane ka system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "catalog": "node cli.js catalog",
+    "serve": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
