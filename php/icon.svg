@@ -1,1 +1,16 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmB2KrZiNuM2bAg2KLYsdqp2KfYptuM2YjYsSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGI1ODZjIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE0Nzg4ZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjZykiLz4KICA8cGF0aCBkPSJNMTY4IDEwNGgxMjhsNzIgNzJ2MjMyYTI0IDI0IDAgMCAxLTI0IDI0SDE2OGEyNCAyNCAwIDAgMS0yNC0yNFYxMjhhMjQgMjQgMCAwIDEgMjQtMjR6IiBmaWxsPSIjZmZmIi8+CiAgPHBhdGggZD0iTTI5NiAxMDRsNzIgNzJoLTcyeiIgZmlsbD0iI2NmZTNlOCIvPgogIDxyZWN0IHg9IjE4NCIgeT0iMjI0IiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iIzE0Nzg4ZiIgb3BhY2l0eT0iLjc1Ii8+CiAgPHJlY3QgeD0iMTg0IiB5PSIyNzIiIHdpZHRoPSIxNDQiIGhlaWdodD0iMTYiIHJ4PSI4IiBmaWxsPSIjMTQ3ODhmIiBvcGFjaXR5PSIuNTUiLz4KICA8cmVjdCB4PSIxODQiIHk9IjMyMCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iIzE0Nzg4ZiIgb3BhY2l0eT0iLjQiLz4KICA8Y2lyY2xlIGN4PSIzNTIiIGN5PSIzNjgiIHI9IjY0IiBmaWxsPSIjNWE5YTM3Ii8+CiAgPHBhdGggZD0iTTMyMiAzNjhsMjIgMjIgNDAtNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="فتویٰ آرکائیور">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b586c"/>
+      <stop offset="1" stop-color="#14788f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <path d="M168 104h128l72 72v232a24 24 0 0 1-24 24H168a24 24 0 0 1-24-24V128a24 24 0 0 1 24-24z" fill="#fff"/>
+  <path d="M296 104l72 72h-72z" fill="#cfe3e8"/>
+  <rect x="184" y="224" width="144" height="16" rx="8" fill="#14788f" opacity=".75"/>
+  <rect x="184" y="272" width="144" height="16" rx="8" fill="#14788f" opacity=".55"/>
+  <rect x="184" y="320" width="96" height="16" rx="8" fill="#14788f" opacity=".4"/>
+  <circle cx="352" cy="368" r="64" fill="#5a9a37"/>
+  <path d="M322 368l22 22 40-44" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

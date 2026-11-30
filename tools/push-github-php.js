@@ -1,1 +1,179 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQonc3RyaWN0JzsKCi8qKgogKiBGYXR3YVFBIOKAlCBjUGFuZWwga2UgbGl5ZSAicGFja2FnZSBsYXlvdXQiIHNlZWRoYSBHaXRIdWIgcGFyIGJoZWp0YSBoYWkuCiAqCiAqIFJlcG8gUk9PVCBhaXNhIGhvZ2E6CiAqICAgaW5kZXguaHRtbCAgICAgICAgIDwtIHBocC9pbmRleC5odG1sIChzdGF0aWMgVUkpCiAqICAgY2F0YWxvZy5qc29uICAgICAgIDwtIHBocC9jYXRhbG9nLmpzb24gKHN0YXRpYyBmYWxsYmFjaykKICogICBzdHlsZS5jc3MsIGFwcC5qcywgc3cuanMsIGljb25zLi4uICA8LSBwaHAvKiAoc3RhdGljIGFzc2V0cykKICogICBpbmRleC5waHAgICAgICAgICAgPC0gcGhwL2luZGV4LnBocCAoL2FwaS8qKQogKiAgIC5odGFjY2VzcyAgICAgICAgICA8LSBwaHAvLmh0YWNjZXNzCiAqICAgZmF0d2FxYS9kYXRhLy4uLiAgIDwtIGRhdGEvY2F0YWxvZy5qc29uLCBkYXRhL2RldGFpbHMuanNvbgogKiAgIGZhdHdhcWEvbGliLy4uLiAgICA8LSBwaHAvbGliLyoucGhwCiAqICAgZmF0d2FxYS9wdWJsaWMvLi4uIDwtIHB1YmxpYy8qCiAqCiAqIElza2EgbWF0bGFiOiBjUGFuZWwgdGVybWluYWwgc2UgY2xvbmUga2FydGUgaGkgZG9jIHJvb3QgbWUgaW5kZXgucGhwIGhhaS4KICogS29pIGRvY3VtZW50LXJvb3QgYmFkYWxuZSBraSB6YXJ1cmF0IG5haGkuCiAqCiAqIElzdGVtYWw6CiAqICAgbm9kZSB0b29scy9wdXNoLWdpdGh1Yi1waHAuanMgVVNFUk5BTUUvUkVQTyAtLWRyeS1ydW4KICogICBHSVRIVUJfVE9LRU49Z2hwX3h4eCBub2RlIHRvb2xzL3B1c2gtZ2l0aHViLXBocC5qcyBVU0VSTkFNRS9SRVBPCiAqLwoKY29uc3QgZnMgPSByZXF1aXJlKCdmcycpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgncGF0aCcpOwoKY29uc3QgQVBJID0gJ2h0dHBzOi8vYXBpLmdpdGh1Yi5jb20nOwpjb25zdCBST09UID0gcGF0aC5qb2luKF9fZGlybmFtZSwgJy4uJyk7Cgpjb25zdCBESVJFQ1RfTUFQID0gWwogIFsnaW5kZXguaHRtbCcsICdwaHAvaW5kZXguaHRtbCddLAogIFsnY2F0YWxvZy5qc29uJywgJ3BocC9jYXRhbG9nLmpzb24nXSwKICBbJ2luZGV4LnBocCcsICdwaHAvaW5kZXgucGhwJ10sCiAgWycuaHRhY2Nlc3MnLCAncGhwLy5odGFjY2VzcyddLAogIFsnc3R5bGUuY3NzJywgJ3BocC9zdHlsZS5jc3MnXSwKICBbJ2FwcC5qcycsICdwaHAvYXBwLmpzJ10sCiAgWydzdy5qcycsICdwaHAvc3cuanMnXSwKICBbJ21hbmlmZXN0LndlYm1hbmlmZXN0JywgJ3BocC9tYW5pZmVzdC53ZWJtYW5pZmVzdCddLAogIFsnaWNvbi5zdmcnLCAncGhwL2ljb24uc3ZnJ10sCiAgWydpY29uLTE5Mi5wbmcnLCAncGhwL2ljb24tMTkyLnBuZyddLAogIFsnaWNvbi01MTIucG5nJywgJ3BocC9pY29uLTUxMi5wbmcnXSwKICBbJ3JvYm90cy50eHQnLCAncGhwL3JvYm90cy50eHQnXSwKICBbJ2ZhdHdhcWEvZGF0YS9jYXRhbG9nLmpzb24nLCAnZGF0YS9jYXRhbG9nLmpzb24nXSwKICBbJ2ZhdHdhcWEvZGF0YS9kZXRhaWxzLmpzb24nLCAnZGF0YS9kZXRhaWxzLmpzb24nXSwKXTsKCmZ1bmN0aW9uIGVuY29kZVBhdGgocCkgewogIHJldHVybiBwLnNwbGl0KCcvJykubWFwKGVuY29kZVVSSUNvbXBvbmVudCkuam9pbignLycpOwp9CgpmdW5jdGlvbiBjb2xsZWN0KCkgewogIGNvbnN0IGZpbGVzID0gW107CiAgY29uc3QgcHVzaCA9IChyZXBvUGF0aCwgbG9jYWxSZWwpID0+IHsKICAgIGNvbnN0IGFicyA9IHBhdGguam9pbihST09ULCBsb2NhbFJlbCk7CiAgICBpZiAoZnMuZXhpc3RzU3luYyhhYnMpICYmIGZzLnN0YXRTeW5jKGFicykuaXNGaWxlKCkpIGZpbGVzLnB1c2goW3JlcG9QYXRoLCBsb2NhbFJlbF0pOwogIH07CgogIGZvciAoY29uc3QgW3JlcG9QYXRoLCBsb2NhbFJlbF0gb2YgRElSRUNUX01BUCkgcHVzaChyZXBvUGF0aCwgbG9jYWxSZWwpOwoKICBjb25zdCB3YWxrID0gKGxvY2FsRGlyLCByZXBvRGlyKSA9PiB7CiAgICBjb25zdCBhYnMgPSBwYXRoLmpvaW4oUk9PVCwgbG9jYWxEaXIpOwogICAgaWYgKCFmcy5leGlzdHNTeW5jKGFicykpIHJldHVybjsKICAgIGZvciAoY29uc3QgZW50cnkgb2YgZnMucmVhZGRpclN5bmMoYWJzLCB7IHdpdGhGaWxlVHlwZXM6IHRydWUgfSkpIHsKICAgICAgY29uc3QgbG9jYWxSZWwgPSBwYXRoLmpvaW4obG9jYWxEaXIsIGVudHJ5Lm5hbWUpLnNwbGl0KHBhdGguc2VwKS5qb2luKCcvJyk7CiAgICAgIGNvbnN0IHJlcG9SZWwgPSByZXBvRGlyICsgJy8nICsgZW50cnkubmFtZTsKICAgICAgaWYgKGVudHJ5LmlzRGlyZWN0b3J5KCkpIHdhbGsobG9jYWxSZWwsIHJlcG9SZWwpOwogICAgICBlbHNlIGlmIChlbnRyeS5pc0ZpbGUoKSkgcHVzaChyZXBvUmVsLCBsb2NhbFJlbCk7CiAgICB9CiAgfTsKCiAgd2FsaygncGhwL2xpYicsICdmYXR3YXFhL2xpYicpOwogIHdhbGsoJ3B1YmxpYycsICdmYXR3YXFhL3B1YmxpYycpOwoKICBjb25zdCBzZWVuID0gbmV3IFNldCgpOwogIHJldHVybiBmaWxlcy5maWx0ZXIoKFtyZXBvUGF0aF0pID0+IHsKICAgIGlmIChzZWVuLmhhcyhyZXBvUGF0aCkpIHJldHVybiBmYWxzZTsKICAgIHNlZW4uYWRkKHJlcG9QYXRoKTsKICAgIHJldHVybiB0cnVlOwogIH0pLnNvcnQoKGEsIGIpID0+IGFbMF0ubG9jYWxlQ29tcGFyZShiWzBdKSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIGFwaSh0b2tlbiwgbWV0aG9kLCB1cmwsIGJvZHkpIHsKICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChBUEkgKyB1cmwsIHsKICAgIG1ldGhvZCwKICAgIGhlYWRlcnM6IHsKICAgICAgQXV0aG9yaXphdGlvbjogYEJlYXJlciAke3Rva2VufWAsCiAgICAgIEFjY2VwdDogJ2FwcGxpY2F0aW9uL3ZuZC5naXRodWIranNvbicsCiAgICAgICdYLUdpdEh1Yi1BcGktVmVyc2lvbic6ICcyMDIyLTExLTI4JywKICAgICAgJ1VzZXItQWdlbnQnOiAnZmF0d2FxYS1jcGFuZWwtcHVzaCcsCiAgICAgIC4uLihib2R5ID8geyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0gOiB7fSksCiAgICB9LAogICAgYm9keTogYm9keSA/IEpTT04uc3RyaW5naWZ5KGJvZHkpIDogdW5kZWZpbmVkLAogIH0pOwogIGNvbnN0IHRleHQgPSBhd2FpdCByZXMudGV4dCgpOwogIGxldCBkYXRhID0gbnVsbDsKICB0cnkgeyBkYXRhID0gdGV4dCA/IEpTT04ucGFyc2UodGV4dCkgOiBudWxsOyB9IGNhdGNoIChfKSB7IGRhdGEgPSB0ZXh0OyB9CiAgaWYgKCFyZXMub2spIHsKICAgIGNvbnN0IG1zZyA9IChkYXRhICYmIGRhdGEubWVzc2FnZSkgfHwgU3RyaW5nKHRleHQpLnNsaWNlKDAsIDIwMCk7CiAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoYCR7cmVzLnN0YXR1c30gJHttc2d9YCk7CiAgICBlcnIuc3RhdHVzID0gcmVzLnN0YXR1czsKICAgIHRocm93IGVycjsKICB9CiAgcmV0dXJuIGRhdGE7Cn0KCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgY29uc3QgYXJncyA9IHByb2Nlc3MuYXJndi5zbGljZSgyKTsKICBjb25zdCByZXBvQXJnID0gYXJncy5maW5kKChhKSA9PiAhYS5zdGFydHNXaXRoKCctLScpKTsKICBjb25zdCBkcnlSdW4gPSBhcmdzLmluY2x1ZGVzKCctLWRyeS1ydW4nKTsKICBjb25zdCB0b2tlbiA9IHByb2Nlc3MuZW52LkdJVEhVQl9UT0tFTiB8fCBwcm9jZXNzLmVudi5HSF9UT0tFTiB8fCAnJzsKCiAgaWYgKCFyZXBvQXJnIHx8ICFyZXBvQXJnLmluY2x1ZGVzKCcvJykpIHsKICAgIGNvbnNvbGUuZXJyb3IoJ0lzdGVtYWw6IEdJVEhVQl9UT0tFTj1naHBfeHh4IG5vZGUgdG9vbHMvcHVzaC1naXRodWItcGhwLmpzIFVTRVJOQU1FL1JFUE8nKTsKICAgIHByb2Nlc3MuZXhpdCgxKTsKICB9CgogIGNvbnN0IHJlcG8gPSByZXBvQXJnCiAgICAucmVwbGFjZSgvXmh0dHBzPzpcL1wvZ2l0aHViXC5jb21cLy8sICcnKQogICAgLnJlcGxhY2UoL1wuZ2l0JC8sICcnKQogICAgLnJlcGxhY2UoL1wvKyQvLCAnJyk7CiAgY29uc3QgZmlsZXMgPSBjb2xsZWN0KCk7CgogIGxldCB0b3RhbCA9IDA7CiAgZm9yIChjb25zdCBbLCBsb2NhbFJlbF0gb2YgZmlsZXMpIHRvdGFsICs9IGZzLnN0YXRTeW5jKHBhdGguam9pbihST09ULCBsb2NhbFJlbCkpLnNpemU7CgogIGNvbnNvbGUubG9nKGBSZXBvICA6ICR7cmVwb31gKTsKICBjb25zb2xlLmxvZyhgRmlsZXMgOiAke2ZpbGVzLmxlbmd0aH0gICgkeyh0b3RhbCAvIDEwMjQgLyAxMDI0KS50b0ZpeGVkKDIpfSBNQilgKTsKICBjb25zb2xlLmxvZygnTGF5b3V0OiByZXBvIHJvb3QgPSBjUGFuZWwgZG9jdW1lbnQgcm9vdCAoaW5kZXgucGhwICsgZmF0d2FxYS8pJyk7CiAgZm9yIChjb25zdCBbcmVwb1BhdGhdIG9mIGZpbGVzKSBjb25zb2xlLmxvZyhgICAke3JlcG9QYXRofWApOwoKICBpZiAoZHJ5UnVuKSB7CiAgICBjb25zb2xlLmxvZygnXG4tLWRyeS1ydW46IGt1Y2ggdXBsb2FkIG5haGkgaHVhLicpOwogICAgcmV0dXJuOwogIH0KICBpZiAoIXRva2VuKSB7CiAgICBjb25zb2xlLmVycm9yKCdcbkdJVEhVQl9UT0tFTiBuYWhpIG1pbGEuIFBlaGxlIHRva2VuIGJhbmF5ZWluLCBwaGlyIGNvbW1hbmQga2Ugc2F0aCBkZWluLicpOwogICAgcHJvY2Vzcy5leGl0KDEpOwogIH0KCiAgY29uc29sZS5sb2coJ1xuR2l0SHViIHBhciBiaGVqYSBqYSByYWhhIGhhaS4uLicpOwogIGxldCBkb25lID0gMCwgZmFpbGVkID0gMDsKICBmb3IgKGNvbnN0IFtyZXBvUGF0aCwgbG9jYWxSZWxdIG9mIGZpbGVzKSB7CiAgICBjb25zdCBjb250ZW50ID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCBsb2NhbFJlbCkpLnRvU3RyaW5nKCdiYXNlNjQnKTsKICAgIGNvbnN0IHVybCA9IGAvcmVwb3MvJHtyZXBvfS9jb250ZW50cy8ke2VuY29kZVBhdGgocmVwb1BhdGgpfWA7CiAgICB0cnkgewogICAgICBsZXQgc2hhOwogICAgICB0cnkgewogICAgICAgIGNvbnN0IGN1ciA9IGF3YWl0IGFwaSh0b2tlbiwgJ0dFVCcsIHVybCk7CiAgICAgICAgc2hhID0gY3VyICYmIGN1ci5zaGE7CiAgICAgIH0gY2F0Y2ggKGVycikgewogICAgICAgIGlmIChlcnIuc3RhdHVzICE9PSA0MDQpIHRocm93IGVycjsKICAgICAgfQogICAgICBhd2FpdCBhcGkodG9rZW4sICdQVVQnLCB1cmwsIHsKICAgICAgICBtZXNzYWdlOiBgY1BhbmVsIHBhY2thZ2U6ICR7cmVwb1BhdGh9YCwKICAgICAgICBjb250ZW50LAogICAgICAgIC4uLihzaGEgPyB7IHNoYSB9IDoge30pLAogICAgICB9KTsKICAgICAgZG9uZSArPSAxOwogICAgICBjb25zb2xlLmxvZyhgICDinJMgJHtyZXBvUGF0aH1gKTsKICAgIH0gY2F0Y2ggKGVycikgewogICAgICBmYWlsZWQgKz0gMTsKICAgICAgY29uc29sZS5sb2coYCAg4pyXICR7cmVwb1BhdGh9IOKAlCAke2Vyci5tZXNzYWdlfWApOwogICAgfQogIH0KCiAgY29uc29sZS5sb2coYFxuTXVrYW1tYWw6ICR7ZG9uZX0gdXBsb2FkLCAke2ZhaWxlZH0gZmFpbC5gKTsKICBpZiAoZmFpbGVkKSB7CiAgICBjb25zb2xlLmxvZygnXG5DaGVjayBrYXJlaW46IHJlcG8gbmFhbSwgdG9rZW4gc2NvcGUgInJlcG8iLCB0b2tlbiBleHBpcmUgdG8gbmFoaSBodWEuJyk7CiAgICBwcm9jZXNzLmV4aXQoMSk7CiAgfQogIGNvbnNvbGUubG9nKGBcbkFiIGNQYW5lbCB0ZXJtaW5hbCBtZTogZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS8ke3JlcG99LmdpdGApOwogIGNvbnNvbGUubG9nKCdLYWFtIGtlIGJhYWQgdG9rZW4gcmV2b2tlIGthciBkZWluOiBnaXRodWIuY29tL3NldHRpbmdzL3Rva2VucycpOwp9CgptYWluKCkuY2F0Y2goKGVycikgPT4gewogIGNvbnNvbGUuZXJyb3IoJ0Vycm9yOicsIGVyci5tZXNzYWdlKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0pOwo=
+#!/usr/bin/env node
+'strict';
+
+/**
+ * FatwaQA — cPanel ke liye "package layout" seedha GitHub par bhejta hai.
+ *
+ * Repo ROOT aisa hoga:
+ *   index.html         <- php/index.html (static UI)
+ *   catalog.json       <- php/catalog.json (static fallback)
+ *   style.css, app.js, sw.js, icons...  <- php/* (static assets)
+ *   index.php          <- php/index.php (/api/*)
+ *   .htaccess          <- php/.htaccess
+ *   fatwaqa/data/...   <- data/catalog.json, data/details.json
+ *   fatwaqa/lib/...    <- php/lib/*.php
+ *   fatwaqa/public/... <- public/*
+ *
+ * Iska matlab: cPanel terminal se clone karte hi doc root me index.php hai.
+ * Koi document-root badalne ki zarurat nahi.
+ *
+ * Istemal:
+ *   node tools/push-github-php.js USERNAME/REPO --dry-run
+ *   GITHUB_TOKEN=ghp_xxx node tools/push-github-php.js USERNAME/REPO
+ */
+
+const fs = require('fs');
+const path = require('path');
+
+const API = 'https://api.github.com';
+const ROOT = path.join(__dirname, '..');
+
+const DIRECT_MAP = [
+  ['index.html', 'php/index.html'],
+  ['catalog.json', 'php/catalog.json'],
+  ['index.php', 'php/index.php'],
+  ['.htaccess', 'php/.htaccess'],
+  ['style.css', 'php/style.css'],
+  ['app.js', 'php/app.js'],
+  ['sw.js', 'php/sw.js'],
+  ['manifest.webmanifest', 'php/manifest.webmanifest'],
+  ['icon.svg', 'php/icon.svg'],
+  ['icon-192.png', 'php/icon-192.png'],
+  ['icon-512.png', 'php/icon-512.png'],
+  ['robots.txt', 'php/robots.txt'],
+  ['fatwaqa/data/catalog.json', 'data/catalog.json'],
+  ['fatwaqa/data/details.json', 'data/details.json'],
+];
+
+function encodePath(p) {
+  return p.split('/').map(encodeURIComponent).join('/');
+}
+
+function collect() {
+  const files = [];
+  const push = (repoPath, localRel) => {
+    const abs = path.join(ROOT, localRel);
+    if (fs.existsSync(abs) && fs.statSync(abs).isFile()) files.push([repoPath, localRel]);
+  };
+
+  for (const [repoPath, localRel] of DIRECT_MAP) push(repoPath, localRel);
+
+  const walk = (localDir, repoDir) => {
+    const abs = path.join(ROOT, localDir);
+    if (!fs.existsSync(abs)) return;
+    for (const entry of fs.readdirSync(abs, { withFileTypes: true })) {
+      const localRel = path.join(localDir, entry.name).split(path.sep).join('/');
+      const repoRel = repoDir + '/' + entry.name;
+      if (entry.isDirectory()) walk(localRel, repoRel);
+      else if (entry.isFile()) push(repoRel, localRel);
+    }
+  };
+
+  walk('php/lib', 'fatwaqa/lib');
+  walk('public', 'fatwaqa/public');
+
+  const seen = new Set();
+  return files.filter(([repoPath]) => {
+    if (seen.has(repoPath)) return false;
+    seen.add(repoPath);
+    return true;
+  }).sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+async function api(token, method, url, body) {
+  const res = await fetch(API + url, {
+    method,
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'fatwaqa-cpanel-push',
+      ...(body ? { 'Content-Type': 'application/json' } : {}),
+    },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const text = await res.text();
+  let data = null;
+  try { data = text ? JSON.parse(text) : null; } catch (_) { data = text; }
+  if (!res.ok) {
+    const msg = (data && data.message) || String(text).slice(0, 200);
+    const err = new Error(`${res.status} ${msg}`);
+    err.status = res.status;
+    throw err;
+  }
+  return data;
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const repoArg = args.find((a) => !a.startsWith('--'));
+  const dryRun = args.includes('--dry-run');
+  const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
+
+  if (!repoArg || !repoArg.includes('/')) {
+    console.error('Istemal: GITHUB_TOKEN=ghp_xxx node tools/push-github-php.js USERNAME/REPO');
+    process.exit(1);
+  }
+
+  const repo = repoArg
+    .replace(/^https?:\/\/github\.com\//, '')
+    .replace(/\.git$/, '')
+    .replace(/\/+$/, '');
+  const files = collect();
+
+  let total = 0;
+  for (const [, localRel] of files) total += fs.statSync(path.join(ROOT, localRel)).size;
+
+  console.log(`Repo  : ${repo}`);
+  console.log(`Files : ${files.length}  (${(total / 1024 / 1024).toFixed(2)} MB)`);
+  console.log('Layout: repo root = cPanel document root (index.php + fatwaqa/)');
+  for (const [repoPath] of files) console.log(`  ${repoPath}`);
+
+  if (dryRun) {
+    console.log('\n--dry-run: kuch upload nahi hua.');
+    return;
+  }
+  if (!token) {
+    console.error('\nGITHUB_TOKEN nahi mila. Pehle token banayein, phir command ke sath dein.');
+    process.exit(1);
+  }
+
+  console.log('\nGitHub par bheja ja raha hai...');
+  let done = 0, failed = 0;
+  for (const [repoPath, localRel] of files) {
+    const content = fs.readFileSync(path.join(ROOT, localRel)).toString('base64');
+    const url = `/repos/${repo}/contents/${encodePath(repoPath)}`;
+    try {
+      let sha;
+      try {
+        const cur = await api(token, 'GET', url);
+        sha = cur && cur.sha;
+      } catch (err) {
+        if (err.status !== 404) throw err;
+      }
+      await api(token, 'PUT', url, {
+        message: `cPanel package: ${repoPath}`,
+        content,
+        ...(sha ? { sha } : {}),
+      });
+      done += 1;
+      console.log(`  ✓ ${repoPath}`);
+    } catch (err) {
+      failed += 1;
+      console.log(`  ✗ ${repoPath} — ${err.message}`);
+    }
+  }
+
+  console.log(`\nMukammal: ${done} upload, ${failed} fail.`);
+  if (failed) {
+    console.log('\nCheck karein: repo naam, token scope "repo", token expire to nahi hua.');
+    process.exit(1);
+  }
+  console.log(`\nAb cPanel terminal me: git clone https://github.com/${repo}.git`);
+  console.log('Kaam ke baad token revoke kar dein: github.com/settings/tokens');
+}
+
+main().catch((err) => {
+  console.error('Error:', err.message);
+  process.exit(1);
+});

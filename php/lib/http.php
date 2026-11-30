@@ -1,1 +1,89 @@
-PD9waHAKLyoqIGNVUkwgaGVscGVycyDigJQgY1BhbmVsIHBhciBhbGxvd191cmxfZm9wZW4gYmFuZCBobyB0byBiaGkgY2hhbHRlIGhhaW4uICovCgovKiogSVB2NCBmb3JjZSArIHRob2RhIHJldHJ5OiBob3N0aW5nIHNlcnZlcnMgcGFyIElQdjYgLyB0ZW1wb3JhcnkgcmVmdXNlIHNlIGJhY2hhdGEgaGFpLiAqLwpmdW5jdGlvbiBmcV9jdXJsX2lwdjQoYXJyYXkgJiRvcHRpb25zKTogdm9pZAp7CiAgICBpZiAoZGVmaW5lZCgnQ1VSTF9JUFJFU09MVkVfVjQnKSkgewogICAgICAgICRvcHRpb25zW0NVUkxPUFRfSVBSRVNPTFZFXSA9IENVUkxfSVBSRVNPTFZFX1Y0OwogICAgfQp9CgpmdW5jdGlvbiBmcV9mZXRjaF90ZXh0KHN0cmluZyAkdXJsLCBpbnQgJHRpbWVvdXQgPSAzMCk6IHN0cmluZwp7CiAgICAkY29kZSA9IDA7CiAgICAkZXJyID0gJyc7CgogICAgZm9yICgkYXR0ZW1wdCA9IDE7ICRhdHRlbXB0IDw9IDI7ICRhdHRlbXB0KyspIHsKICAgICAgICAkb3B0aW9ucyA9IFsKICAgICAgICAgICAgQ1VSTE9QVF9SRVRVUk5UUkFOU0ZFUiA9PiB0cnVlLAogICAgICAgICAgICBDVVJMT1BUX0ZPTExPV0xPQ0FUSU9OID0+IHRydWUsCiAgICAgICAgICAgIENVUkxPUFRfRlJFU0hfQ09OTkVDVCA9PiB0cnVlLAogICAgICAgICAgICBDVVJMT1BUX0NPTk5FQ1RUSU1FT1VUID0+IDE1LAogICAgICAgICAgICBDVVJMT1BUX1RJTUVPVVQgPT4gJHRpbWVvdXQsCiAgICAgICAgICAgIENVUkxPUFRfVVNFUkFHRU5UID0+ICdNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTMpIEZhdHdhUUEvMi4wJywKICAgICAgICAgICAgQ1VSTE9QVF9IVFRQSEVBREVSID0+IFsKICAgICAgICAgICAgICAgICdBY2NlcHQtTGFuZ3VhZ2U6IHVyLGVuO3E9MC44JywKICAgICAgICAgICAgICAgICdSZWZlcmVyOiBodHRwczovL2ZhdHdhcWEuY29tLycsCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgIENVUkxPUFRfU1NMX1ZFUklGWVBFRVIgPT4gdHJ1ZSwKICAgICAgICBdOwogICAgICAgIGZxX2N1cmxfaXB2NCgkb3B0aW9ucyk7CgogICAgICAgICRjaCA9IGN1cmxfaW5pdCgkdXJsKTsKICAgICAgICBjdXJsX3NldG9wdF9hcnJheSgkY2gsICRvcHRpb25zKTsKICAgICAgICAkYm9keSA9IGN1cmxfZXhlYygkY2gpOwogICAgICAgICRlcnIgPSBjdXJsX2Vycm9yKCRjaCk7CiAgICAgICAgJGNvZGUgPSAoaW50KWN1cmxfZ2V0aW5mbygkY2gsIENVUkxJTkZPX0hUVFBfQ09ERSk7CiAgICAgICAgY3VybF9jbG9zZSgkY2gpOwoKICAgICAgICBpZiAoJGJvZHkgIT09IGZhbHNlICYmICRjb2RlID49IDIwMCAmJiAkY29kZSA8IDMwMCkgcmV0dXJuICRib2R5OwogICAgICAgIGlmICgkYXR0ZW1wdCA8IDIpIHVzbGVlcCgxMDAwMDAwKTsgLy8gMSBzZWNvbmQKICAgIH0KCiAgICB0aHJvdyBuZXcgUnVudGltZUV4Y2VwdGlvbigiUGFnZSBuYWhpIG1pbGEgKEhUVFAgJGNvZGUpIiAuICgkZXJyID8gIjogJGVyciIgOiAnJykpOwp9CgpmdW5jdGlvbiBmcV9kb3dubG9hZF9maWxlKHN0cmluZyAkdXJsLCBzdHJpbmcgJGRlc3QpOiBpbnQKewogICAgJGNvZGUgPSAwOwogICAgJGVyciA9ICcnOwogICAgJHNpemUgPSAwOwogICAgJGRlbGF5cyA9IFswLCAxMDAwMDAwLCAzMDAwMDAwXTsgLy8gcGVobGUgMXMsIHBoaXIgM3MKCiAgICBmb3IgKCRhdHRlbXB0ID0gMTsgJGF0dGVtcHQgPD0gMzsgJGF0dGVtcHQrKykgewogICAgICAgICRmcCA9IEBmb3BlbigkZGVzdCwgJ3diJyk7CiAgICAgICAgaWYgKCEkZnApIHRocm93IG5ldyBSdW50aW1lRXhjZXB0aW9uKCJUZW1wb3JhcnkgZmlsZSBuYWhpIGJhbiBzYWthIik7CgogICAgICAgICRvcHRpb25zID0gWwogICAgICAgICAgICBDVVJMT1BUX0ZJTEUgPT4gJGZwLAogICAgICAgICAgICBDVVJMT1BUX0ZPTExPV0xPQ0FUSU9OID0+IHRydWUsCiAgICAgICAgICAgIENVUkxPUFRfRlJFU0hfQ09OTkVDVCA9PiB0cnVlLAogICAgICAgICAgICBDVVJMT1BUX0NPTk5FQ1RUSU1FT1VUID0+IDE1LAogICAgICAgICAgICBDVVJMT1BUX1RJTUVPVVQgPT4gMTgwLAogICAgICAgICAgICBDVVJMT1BUX1VTRVJBR0VOVCA9PiAnTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDEzKSBGYXR3YVFBLzIuMCcsCiAgICAgICAgICAgIENVUkxPUFRfSFRUUEhFQURFUiA9PiBbCiAgICAgICAgICAgICAgICAnQWNjZXB0LUxhbmd1YWdlOiB1cixlbjtxPTAuOCcsCiAgICAgICAgICAgICAgICAnUmVmZXJlcjogaHR0cHM6Ly9mYXR3YXFhLmNvbS8nLAogICAgICAgICAgICBdLAogICAgICAgICAgICBDVVJMT1BUX1NTTF9WRVJJRllQRUVSID0+IHRydWUsCiAgICAgICAgXTsKICAgICAgICBmcV9jdXJsX2lwdjQoJG9wdGlvbnMpOwoKICAgICAgICAkY2ggPSBjdXJsX2luaXQoJHVybCk7CiAgICAgICAgY3VybF9zZXRvcHRfYXJyYXkoJGNoLCAkb3B0aW9ucyk7CiAgICAgICAgJG9rID0gY3VybF9leGVjKCRjaCk7CiAgICAgICAgJGVyciA9IGN1cmxfZXJyb3IoJGNoKTsKICAgICAgICAkY29kZSA9IChpbnQpY3VybF9nZXRpbmZvKCRjaCwgQ1VSTElORk9fSFRUUF9DT0RFKTsKICAgICAgICAkc2l6ZSA9IChpbnQpY3VybF9nZXRpbmZvKCRjaCwgQ1VSTElORk9fU0laRV9ET1dOTE9BRCk7CiAgICAgICAgY3VybF9jbG9zZSgkY2gpOwogICAgICAgIGZjbG9zZSgkZnApOwoKICAgICAgICBpZiAoJG9rICYmICRjb2RlID49IDIwMCAmJiAkY29kZSA8IDMwMCkgcmV0dXJuICRzaXplOwoKICAgICAgICBAdW5saW5rKCRkZXN0KTsKICAgICAgICBpZiAoJGF0dGVtcHQgPCAzKSB1c2xlZXAoJGRlbGF5c1skYXR0ZW1wdF0gPz8gMTAwMDAwMCk7CiAgICB9CgogICAgdGhyb3cgbmV3IFJ1bnRpbWVFeGNlcHRpb24oIkRvd25sb2FkIGZhaWwgKEhUVFAgJGNvZGUpIiAuICgkZXJyID8gIjogJGVyciIgOiAnJykpOwp9Cg==
+<?php
+/** cURL helpers — cPanel par allow_url_fopen band ho to bhi chalte hain. */
+
+/** IPv4 force + thoda retry: hosting servers par IPv6 / temporary refuse se bachata hai. */
+function fq_curl_ipv4(array &$options): void
+{
+    if (defined('CURL_IPRESOLVE_V4')) {
+        $options[CURLOPT_IPRESOLVE] = CURL_IPRESOLVE_V4;
+    }
+}
+
+function fq_fetch_text(string $url, int $timeout = 30): string
+{
+    $code = 0;
+    $err = '';
+
+    for ($attempt = 1; $attempt <= 2; $attempt++) {
+        $options = [
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_FOLLOWLOCATION => true,
+            CURLOPT_FRESH_CONNECT => true,
+            CURLOPT_CONNECTTIMEOUT => 15,
+            CURLOPT_TIMEOUT => $timeout,
+            CURLOPT_USERAGENT => 'Mozilla/5.0 (Linux; Android 13) FatwaQA/2.0',
+            CURLOPT_HTTPHEADER => [
+                'Accept-Language: ur,en;q=0.8',
+                'Referer: https://fatwaqa.com/',
+            ],
+            CURLOPT_SSL_VERIFYPEER => true,
+        ];
+        fq_curl_ipv4($options);
+
+        $ch = curl_init($url);
+        curl_setopt_array($ch, $options);
+        $body = curl_exec($ch);
+        $err = curl_error($ch);
+        $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+
+        if ($body !== false && $code >= 200 && $code < 300) return $body;
+        if ($attempt < 2) usleep(1000000); // 1 second
+    }
+
+    throw new RuntimeException("Page nahi mila (HTTP $code)" . ($err ? ": $err" : ''));
+}
+
+function fq_download_file(string $url, string $dest): int
+{
+    $code = 0;
+    $err = '';
+    $size = 0;
+    $delays = [0, 1000000, 3000000]; // pehle 1s, phir 3s
+
+    for ($attempt = 1; $attempt <= 3; $attempt++) {
+        $fp = @fopen($dest, 'wb');
+        if (!$fp) throw new RuntimeException("Temporary file nahi ban saka");
+
+        $options = [
+            CURLOPT_FILE => $fp,
+            CURLOPT_FOLLOWLOCATION => true,
+            CURLOPT_FRESH_CONNECT => true,
+            CURLOPT_CONNECTTIMEOUT => 15,
+            CURLOPT_TIMEOUT => 180,
+            CURLOPT_USERAGENT => 'Mozilla/5.0 (Linux; Android 13) FatwaQA/2.0',
+            CURLOPT_HTTPHEADER => [
+                'Accept-Language: ur,en;q=0.8',
+                'Referer: https://fatwaqa.com/',
+            ],
+            CURLOPT_SSL_VERIFYPEER => true,
+        ];
+        fq_curl_ipv4($options);
+
+        $ch = curl_init($url);
+        curl_setopt_array($ch, $options);
+        $ok = curl_exec($ch);
+        $err = curl_error($ch);
+        $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        $size = (int)curl_getinfo($ch, CURLINFO_SIZE_DOWNLOAD);
+        curl_close($ch);
+        fclose($fp);
+
+        if ($ok && $code >= 200 && $code < 300) return $size;
+
+        @unlink($dest);
+        if ($attempt < 3) usleep($delays[$attempt] ?? 1000000);
+    }
+
+    throw new RuntimeException("Download fail (HTTP $code)" . ($err ? ": $err" : ''));
+}

@@ -1,1 +1,69 @@
-J3VzZSBzdHJpY3QnOwoKLyoqCiAqIEhhbGthIHNlcnZpY2Ugd29ya2VyOgogKiAtIGFwcCBzaGVsbCBrbyBvZmZsaW5lIGNhY2hlIGthcnRhIGhhaSAobmV0d29yay1maXJzdCwgdGFha2UgdXBkYXRlIGZvcmFuIG1pbGUpCiAqIC0gL2FwaS8gcmVxdWVzdHMga2FiaGkgY2FjaGUgbmFoaSBob3RpCiAqLwoKY29uc3QgQ0FDSEUgPSAnZmF0d2FxYS1zaGVsbC12NCc7CmNvbnN0IEFTU0VUUyA9IFsKICAnLycsCiAgJy9pbmRleC5odG1sJywKICAnL3N0eWxlLmNzcycsCiAgJy9hcHAuanMnLAogICcvbWFuaWZlc3Qud2VibWFuaWZlc3QnLAogICcvaWNvbi5zdmcnLAogICcvaWNvbi0xOTIucG5nJywKICAnL2ljb24tNTEyLnBuZycsCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2luc3RhbGwnLCAoZXZlbnQpID0+IHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMKICAgICAgLm9wZW4oQ0FDSEUpCiAgICAgIC50aGVuKChjYWNoZSkgPT4gY2FjaGUuYWRkQWxsKEFTU0VUUykpCiAgICAgIC50aGVuKCgpID0+IHNlbGYuc2tpcFdhaXRpbmcoKSkKICAgICAgLmNhdGNoKCgpID0+IHNlbGYuc2tpcFdhaXRpbmcoKSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignYWN0aXZhdGUnLCAoZXZlbnQpID0+IHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMKICAgICAgLmtleXMoKQogICAgICAudGhlbigoa2V5cykgPT4gUHJvbWlzZS5hbGwoa2V5cy5maWx0ZXIoKGtleSkgPT4ga2V5ICE9PSBDQUNIRSkubWFwKChrZXkpID0+IGNhY2hlcy5kZWxldGUoa2V5KSkpKQogICAgICAudGhlbigoKSA9PiBzZWxmLmNsaWVudHMuY2xhaW0oKSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignZmV0Y2gnLCAoZXZlbnQpID0+IHsKICBjb25zdCByZXF1ZXN0ID0gZXZlbnQucmVxdWVzdDsKICBpZiAocmVxdWVzdC5tZXRob2QgIT09ICdHRVQnKSByZXR1cm47CgogIGxldCB1cmw7CiAgdHJ5IHsKICAgIHVybCA9IG5ldyBVUkwocmVxdWVzdC51cmwpOwogIH0gY2F0Y2ggKF8pIHsKICAgIHJldHVybjsKICB9CiAgaWYgKHVybC5vcmlnaW4gIT09IHNlbGYubG9jYXRpb24ub3JpZ2luKSByZXR1cm47CiAgaWYgKHVybC5wYXRobmFtZS5zdGFydHNXaXRoKCcvYXBpLycpKSByZXR1cm47CgogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgKGFzeW5jICgpID0+IHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKHJlcXVlc3QpOwogICAgICAgIGlmIChyZXNwb25zZSAmJiByZXNwb25zZS5vaykgewogICAgICAgICAgY29uc3QgY29weSA9IHJlc3BvbnNlLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbigoY2FjaGUpID0+IGNhY2hlLnB1dChyZXF1ZXN0LCBjb3B5KSkuY2F0Y2goKCkgPT4ge30pOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzcG9uc2U7CiAgICAgIH0gY2F0Y2ggKF8pIHsKICAgICAgICBjb25zdCBjYWNoZWQgPSBhd2FpdCBjYWNoZXMubWF0Y2gocmVxdWVzdCk7CiAgICAgICAgaWYgKGNhY2hlZCkgcmV0dXJuIGNhY2hlZDsKICAgICAgICB0aHJvdyBfOwogICAgICB9CiAgICB9KSgpCiAgKTsKfSk7Cg==
+'use strict';
+
+/**
+ * Halka service worker:
+ * - app shell ko offline cache karta hai (network-first, taake update foran mile)
+ * - /api/ requests kabhi cache nahi hoti
+ */
+
+const CACHE = 'fatwaqa-shell-v4';
+const ASSETS = [
+  '/',
+  '/index.html',
+  '/style.css',
+  '/app.js',
+  '/manifest.webmanifest',
+  '/icon.svg',
+  '/icon-192.png',
+  '/icon-512.png',
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches
+      .open(CACHE)
+      .then((cache) => cache.addAll(ASSETS))
+      .then(() => self.skipWaiting())
+      .catch(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+
+  let url;
+  try {
+    url = new URL(request.url);
+  } catch (_) {
+    return;
+  }
+  if (url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith('/api/')) return;
+
+  event.respondWith(
+    (async () => {
+      try {
+        const response = await fetch(request);
+        if (response && response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+        }
+        return response;
+      } catch (_) {
+        const cached = await caches.match(request);
+        if (cached) return cached;
+        throw _;
+      }
+    })()
+  );
+});

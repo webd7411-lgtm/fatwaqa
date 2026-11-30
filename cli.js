@@ -1,1 +1,253 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQondXNlIHN0cmljdCc7Cgpjb25zdCBmcyA9IHJlcXVpcmUoJ2ZzJyk7CmNvbnN0IHBhdGggPSByZXF1aXJlKCdwYXRoJyk7Cgpjb25zdCB7IGJ1aWxkQ2F0YWxvZyB9ID0gcmVxdWlyZSgnLi9saWIvYnVpbGQnKTsKY29uc3QgeyBsb2FkQ2F0YWxvZywgc2VhcmNoRmF0d2FzLCBlbnN1cmVEYXRhRGlyIH0gPSByZXF1aXJlKCcuL2xpYi9jYXRhbG9nJyk7CmNvbnN0IHsgcnVuSm9iLCBmcmVlQnl0ZXMgfSA9IHJlcXVpcmUoJy4vbGliL2pvYicpOwpjb25zdCB7IGlzRmF0d2FVcmwsIG5vcm1hbGl6ZVVybCwgY2F0ZWdvcnlGcm9tVXJsIH0gPSByZXF1aXJlKCcuL2xpYi9zaXRlJyk7CgpmdW5jdGlvbiBwYXJzZUFyZ3MoYXJndikgewogIGNvbnN0IGFyZ3MgPSB7IF86IFtdIH07CiAgY29uc3QgYWRkID0gKGtleSwgdmFsdWUpID0+IHsKICAgIGlmIChhcmdzW2tleV0gPT09IHVuZGVmaW5lZCkgYXJnc1trZXldID0gdmFsdWU7CiAgICBlbHNlIGlmIChBcnJheS5pc0FycmF5KGFyZ3Nba2V5XSkpIGFyZ3Nba2V5XS5wdXNoKHZhbHVlKTsKICAgIGVsc2UgYXJnc1trZXldID0gW2FyZ3Nba2V5XSwgdmFsdWVdOwogIH07CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBhcmd2Lmxlbmd0aDsgaSsrKSB7CiAgICBjb25zdCBhID0gYXJndltpXTsKICAgIGlmIChhLnN0YXJ0c1dpdGgoJy0tJykpIHsKICAgICAgY29uc3QgZXEgPSBhLmluZGV4T2YoJz0nKTsKICAgICAgaWYgKGVxICE9PSAtMSkgewogICAgICAgIGFkZChhLnNsaWNlKDIsIGVxKSwgYS5zbGljZShlcSArIDEpKTsKICAgICAgfSBlbHNlIHsKICAgICAgICBjb25zdCBrZXkgPSBhLnNsaWNlKDIpOwogICAgICAgIGNvbnN0IG5leHQgPSBhcmd2W2kgKyAxXTsKICAgICAgICBpZiAobmV4dCAhPT0gdW5kZWZpbmVkICYmICFuZXh0LnN0YXJ0c1dpdGgoJy0tJykpIHsKICAgICAgICAgIGFkZChrZXksIG5leHQpOwogICAgICAgICAgaSsrOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICBhZGQoa2V5LCB0cnVlKTsKICAgICAgICB9CiAgICAgIH0KICAgIH0gZWxzZSB7CiAgICAgIGFyZ3MuXy5wdXNoKGEpOwogICAgfQogIH0KICByZXR1cm4gYXJnczsKfQoKZnVuY3Rpb24gdG9BcnJheSh2KSB7CiAgaWYgKHYgPT09IHVuZGVmaW5lZCkgcmV0dXJuIFtdOwogIHJldHVybiBBcnJheS5pc0FycmF5KHYpID8gdiA6IFt2XTsKfQoKZnVuY3Rpb24gZm10Qnl0ZXMobikgewogIGlmICghbikgcmV0dXJuICcwIE1CJzsKICBpZiAobiA+IDEwMjQgKiAxMDI0ICogMTAyNCkgcmV0dXJuIGAkeyhuIC8gMTAyNCAvIDEwMjQgLyAxMDI0KS50b0ZpeGVkKDIpfSBHQmA7CiAgcmV0dXJuIGAkeyhuIC8gMTAyNCAvIDEwMjQpLnRvRml4ZWQoMSl9IE1CYDsKfQoKZnVuY3Rpb24gcHJpbnRQcm9ncmVzcyhwKSB7CiAgaWYgKHAucGhhc2UgPT09ICdjYXRhbG9nJykgewogICAgY29uc3QgY2F0ID0gcC5jYXRlZ29yeSA/IGAgfCAke3AuY2F0ZWdvcnl9YCA6ICcnOwogICAgcHJvY2Vzcy5zdGRlcnIud3JpdGUoCiAgICAgIGBccltjYXRhbG9nXSBjYXRlZ29yaWVzICR7cC5jYXRlZ29yaWVzRG9uZSB8fCAwfS8ke3AuY2F0ZWdvcmllc1RvdGFsIHx8ICc/J30gfCBgICsKICAgICAgICBgZmF0YXdhICR7cC5mYXR3YXMgfHwgMH0ke2NhdH0gICAgICAgICAgYAogICAgKTsKICAgIGlmIChwLnN0ZXAgPT09ICdkb25lJykgcHJvY2Vzcy5zdGRlcnIud3JpdGUoJ1xuJyk7CiAgICByZXR1cm47CiAgfQogIGlmIChwLnBoYXNlID09PSAnZG93bmxvYWRpbmcnIHx8IHAucGhhc2UgPT09ICdtZXJnaW5nJykgewogICAgY29uc3QgZ3JvdXAgPSBwLmdyb3VwID8gYCB8ICR7cC5ncm91cH1gIDogJyc7CiAgICBwcm9jZXNzLnN0ZGVyci53cml0ZSgKICAgICAgYFxyWyR7cC5waGFzZX1dICR7cC5kb25lfS8ke3AudG90YWx9IHwgZmFpbCAke3AuZmFpbGVkfSB8ICR7Zm10Qnl0ZXMocC5ieXRlcyl9JHtncm91cH0gICAgICAgICAgYAogICAgKTsKICB9CiAgaWYgKHAucGhhc2UgPT09ICdkb25lJyB8fCBwLnBoYXNlID09PSAnZXJyb3InKSB7CiAgICBwcm9jZXNzLnN0ZGVyci53cml0ZShgXHJbJHtwLnBoYXNlfV0gJHtwLmRvbmV9LyR7cC50b3RhbH0gfCBmYWlsICR7cC5mYWlsZWR9XG5gKTsKICB9Cn0KCmFzeW5jIGZ1bmN0aW9uIGNtZENhdGFsb2coYXJncykgewogIGNvbnN0IGV4aXN0aW5nID0gbG9hZENhdGFsb2coKTsKICBpZiAoZXhpc3RpbmcgJiYgIWFyZ3MuZm9yY2UpIHsKICAgIGNvbnNvbGUubG9nKAogICAgICBgQ2F0YWxvZyBwZWhsZSBzZSBtYXVqb29kIGhhaTogJHtleGlzdGluZy50b3RhbH0gZmF0YXdhLCAke2V4aXN0aW5nLmNhdGVnb3JpZXMubGVuZ3RofSBjYXRlZ29yaWVzLmAKICAgICk7CiAgICBjb25zb2xlLmxvZygnRG9iYXJhIGJhbmFuZSBrZSBsaXllOiBub2RlIGNsaS5qcyBjYXRhbG9nIC0tZm9yY2UnKTsKICAgIHJldHVybjsKICB9CiAgY29uc29sZS5sb2coJ0NhdGFsb2cgYmFuIHJhaGEgaGFpLi4uIChzaXRlIHNlIGxpc3RpbmcgcGFnZXMgcGFyaGkgamEgcmFoaSBoYWluKScpOwogIGNvbnN0IGNhdGFsb2cgPSBhd2FpdCBidWlsZENhdGFsb2coeyBjb25jdXJyZW5jeTogTnVtYmVyKGFyZ3MuY29uY3VycmVuY3kpIHx8IDMsIG9uUHJvZ3Jlc3M6IHByaW50UHJvZ3Jlc3MgfSk7CiAgY29uc29sZS5sb2coYFxuTXVrYW1tYWw6ICR7Y2F0YWxvZy50b3RhbH0gZmF0YXdhLCAke2NhdGFsb2cuY2F0ZWdvcmllcy5sZW5ndGh9IGNhdGVnb3JpZXMuYCk7CiAgY29uc29sZS5sb2coJ0ZpbGU6IGRhdGEvY2F0YWxvZy5qc29uJyk7Cn0KCmFzeW5jIGZ1bmN0aW9uIGNtZENhdGVnb3JpZXMoKSB7CiAgY29uc3QgY2F0YWxvZyA9IGxvYWRDYXRhbG9nKCk7CiAgaWYgKCFjYXRhbG9nKSByZXR1cm4gY29uc29sZS5lcnJvcignUGVobGUgY2F0YWxvZyBiYW5heWVpbjogbm9kZSBjbGkuanMgY2F0YWxvZycpOwogIGZvciAoY29uc3QgYyBvZiBjYXRhbG9nLmNhdGVnb3JpZXMpIHsKICAgIGNvbnN0IG4gPSBTdHJpbmcoYy5jb3VudCA/PyAnJykucGFkU3RhcnQoNSk7CiAgICBjb25zb2xlLmxvZyhgJHtufSAgJHtjLnNsdWcucGFkRW5kKDMyKX0gJHtjLm5hbWV9YCk7CiAgfQp9Cgphc3luYyBmdW5jdGlvbiBjbWRTZWFyY2goYXJncykgewogIGNvbnN0IGNhdGFsb2cgPSBsb2FkQ2F0YWxvZygpOwogIGlmICghY2F0YWxvZykgcmV0dXJuIGNvbnNvbGUuZXJyb3IoJ1BlaGxlIGNhdGFsb2cgYmFuYXllaW46IG5vZGUgY2xpLmpzIGNhdGFsb2cnKTsKICBjb25zdCBxID0gYXJncy5fLnNsaWNlKDEpLmpvaW4oJyAnKSB8fCBhcmdzLnEgfHwgJyc7CiAgY29uc3QgeyB0b3RhbCwgaXRlbXMgfSA9IHNlYXJjaEZhdHdhcyhjYXRhbG9nLCB7CiAgICBxLAogICAgY2F0ZWdvcnk6IGFyZ3MuY2F0ZWdvcnkgfHwgJycsCiAgICBsaW1pdDogTnVtYmVyKGFyZ3MubGltaXQpIHx8IDUwLAogICAgb2Zmc2V0OiBOdW1iZXIoYXJncy5vZmZzZXQpIHx8IDAsCiAgfSk7CiAgY29uc29sZS5sb2coYFRvdGFsOiAke3RvdGFsfWApOwogIGZvciAoY29uc3QgZiBvZiBpdGVtcykgewogICAgY29uc29sZS5sb2coYC0gJHtmLnRpdGxlfVxuICAke2YudXJsfSAgWyR7Zi5jYXRlZ29yeX1dYCk7CiAgfQp9Cgphc3luYyBmdW5jdGlvbiBjbWREb3dubG9hZChhcmdzKSB7CiAgY29uc3QgY2F0YWxvZyA9IGxvYWRDYXRhbG9nKCk7CiAgaWYgKCFjYXRhbG9nKSByZXR1cm4gY29uc29sZS5lcnJvcignUGVobGUgY2F0YWxvZyBiYW5heWVpbjogbm9kZSBjbGkuanMgY2F0YWxvZycpOwoKICBsZXQgaXRlbXMgPSBbXTsKICBjb25zdCB1cmxzID0gdG9BcnJheShhcmdzLnVybCkubWFwKG5vcm1hbGl6ZVVybCkuZmlsdGVyKEJvb2xlYW4pOwoKICBpZiAoYXJncy5hbGwpIHsKICAgIGl0ZW1zID0gY2F0YWxvZy5mYXR3YXMuc2xpY2UoKTsKICB9IGVsc2UgaWYgKGFyZ3MuY2F0ZWdvcnkpIHsKICAgIGl0ZW1zID0gY2F0YWxvZy5mYXR3YXMuZmlsdGVyKAogICAgICAoZikgPT4KICAgICAgICAoQXJyYXkuaXNBcnJheShmLmNhdGVnb3JpZXMpICYmIGYuY2F0ZWdvcmllcy5pbmNsdWRlcyhhcmdzLmNhdGVnb3J5KSkgfHwKICAgICAgICAoIUFycmF5LmlzQXJyYXkoZi5jYXRlZ29yaWVzKSAmJiBmLmNhdGVnb3J5ID09PSBhcmdzLmNhdGVnb3J5KQogICAgKTsKICB9IGVsc2UgaWYgKGFyZ3MucSkgewogICAgaXRlbXMgPSBzZWFyY2hGYXR3YXMoY2F0YWxvZywgeyBxOiBhcmdzLnEsIGNhdGVnb3J5OiBhcmdzLmNhdGVnb3J5IHx8ICcnLCBsaW1pdDogMWU5IH0pLml0ZW1zOwogIH0gZWxzZSBpZiAoIXVybHMubGVuZ3RoKSB7CiAgICBjb25zb2xlLmVycm9yKAogICAgICAnU2VsZWN0aW9uIGRlaW46IC0tYWxsIHwgLS1jYXRlZ29yeSA8c2x1Zz4gfCAtLXEgIjx0ZXh0PiIgfCAtLXVybCA8ZmF0d2EtdXJsPiAoZWsgc2UgenlhZGEgYmFhciknCiAgICApOwogICAgcHJvY2Vzcy5leGl0Q29kZSA9IDE7CiAgICByZXR1cm47CiAgfQoKICBmb3IgKGNvbnN0IHUgb2YgdXJscykgewogICAgaWYgKCFpc0ZhdHdhVXJsKHUpKSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoYEdoYWxhdCBmYXR3YSBVUkw6ICR7dX1gKTsKICAgICAgcHJvY2Vzcy5leGl0Q29kZSA9IDE7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICghaXRlbXMuc29tZSgoeCkgPT4geC51cmwgPT09IHUpKSB7CiAgICAgIGl0ZW1zLnB1c2goeyB1cmw6IHUsIHRpdGxlOiAnJywgY2F0ZWdvcnk6IGNhdGVnb3J5RnJvbVVybCh1KSwgZGF0ZTogbnVsbCB9KTsKICAgIH0KICB9CgogIGNvbnN0IG9mZnNldCA9IE51bWJlcihhcmdzLm9mZnNldCkgfHwgMDsKICBjb25zdCBsaW1pdCA9IGFyZ3MubGltaXQgPyBOdW1iZXIoYXJncy5saW1pdCkgOiBJbmZpbml0eTsKICBpdGVtcyA9IGl0ZW1zLnNsaWNlKG9mZnNldCwgb2Zmc2V0ICsgbGltaXQpOwoKICBpZiAoIWl0ZW1zLmxlbmd0aCkgewogICAgY29uc29sZS5lcnJvcignS29pIGZhdHdhIHNlbGVjdCBuYWhpIGh1YS4nKTsKICAgIHByb2Nlc3MuZXhpdENvZGUgPSAxOwogICAgcmV0dXJuOwogIH0KCiAgY29uc3QgcGVyQ2F0ZWdvcnkgPSBCb29sZWFuKGFyZ3NbJ3Blci1jYXRlZ29yeSddKTsKICBsZXQgb3V0RGlyID0gcGF0aC5yZXNvbHZlKGFyZ3Mub3V0ZGlyIHx8ICdvdXRwdXQnKTsKICBpZiAoYXJncy5vdXQgJiYgcGF0aC5kaXJuYW1lKFN0cmluZyhhcmdzLm91dCkpICE9PSAnLicpIHsKICAgIG91dERpciA9IHBhdGgucmVzb2x2ZShwYXRoLmRpcm5hbWUoU3RyaW5nKGFyZ3Mub3V0KSkpOwogIH0KICBjb25zdCBuYW1lID0gYXJncy5vdXQgPyBwYXRoLmJhc2VuYW1lKFN0cmluZyhhcmdzLm91dCksICcucGRmJykgOiBgZmF0YXdhLSR7RGF0ZS5ub3coKX1gOwoKICBjb25zb2xlLmxvZyhgU2VsZWN0ZWQ6ICR7aXRlbXMubGVuZ3RofSBmYXR3ZWApOwogIGNvbnN0IGZyZWUgPSBmcmVlQnl0ZXMob3V0RGlyKTsKICBpZiAoZnJlZSAhPT0gbnVsbCkgewogICAgY29uc29sZS5sb2coCiAgICAgIGBGcmVlIHNwYWNlOiAke2ZtdEJ5dGVzKGZyZWUpfSB8IGFuZGF6YTogJHtmbXRCeXRlcyhpdGVtcy5sZW5ndGggKiAxLjE1ICogMTAyNCAqIDEwMjQpfSAob3V0cHV0KWAKICAgICk7CiAgfQoKICBjb25zdCByZXN1bHQgPSBhd2FpdCBydW5Kb2IoewogICAgaXRlbXMsCiAgICBtb2RlOiBwZXJDYXRlZ29yeSA/ICdwZXItY2F0ZWdvcnknIDogJ3NpbmdsZScsCiAgICBuYW1lLAogICAgb3V0RGlyLAogICAgY29uY3VycmVuY3k6IE51bWJlcihhcmdzLmNvbmN1cnJlbmN5KSB8fCAzLAogICAgZm9yY2U6IEJvb2xlYW4oYXJncy5mb3JjZSksCiAgICBrZWVwVGVtcDogQm9vbGVhbihhcmdzWydrZWVwLXRlbXAnXSksCiAgICB1bmlmb3JtOiAhYXJnc1snbm8tdW5pZm9ybSddLAogICAgY292ZXI6ICFhcmdzWyduby1jb3ZlciddLAogICAgdG9jOiAhYXJnc1snbm8tdG9jJ10sCiAgICBwYWdlTnVtYmVyczogIWFyZ3NbJ25vLXBhZ2UtbnVtYmVycyddLAogICAgb25Qcm9ncmVzczogcHJpbnRQcm9ncmVzcywKICB9KTsKCiAgY29uc29sZS5sb2coJ1xuTmF0aWplOicpOwogIGZvciAoY29uc3QgbyBvZiByZXN1bHQub3V0cHV0cykgewogICAgY29uc29sZS5sb2coYC0gJHtvLm5hbWV9OiAke28ucGFnZXN9IHBhZ2VzLCAke2ZtdEJ5dGVzKG8uYnl0ZXMpfSAoJHtvLml0ZW1zfSBmYXR3ZSlgKTsKICB9CiAgaWYgKHJlc3VsdC5lcnJvcnMubGVuZ3RoKSB7CiAgICBjb25zb2xlLmxvZyhgXG5GYWlsIGh1ZTogJHtyZXN1bHQuZXJyb3JzLmxlbmd0aH1gKTsKICAgIGZvciAoY29uc3QgZSBvZiByZXN1bHQuZXJyb3JzLnNsaWNlKDAsIDIwKSkgY29uc29sZS5sb2coYCAgISAke2UudXJsIHx8IGUuZ3JvdXB9OiAke2UuZXJyb3J9YCk7CiAgfQp9Cgphc3luYyBmdW5jdGlvbiBjbWRTZXJ2ZShhcmdzKSB7CiAgY29uc3QgeyBzdGFydFNlcnZlciB9ID0gcmVxdWlyZSgnLi9zZXJ2ZXInKTsKICAvLyBob3N0aW5nIChSZW5kZXIgLyBjUGFuZWwgLyBEb2NrZXIgLyBWUFMpIFBPUlQgYXVyIEhPU1QgZW52IHNlIGRldGkgaGFpLgogIC8vIGNQYW5lbC9QYXNzZW5nZXIgUE9SVCBtZWluIHVuaXggc29ja2V0IHBhdGggZGV0YSBoYWkg4oCUIHN0YXJ0U2VydmVyIHVzYXkgYmhpIHNhbWFqaHRhIGhhaS4KICBhd2FpdCBzdGFydFNlcnZlcih7CiAgICBwb3J0OiBhcmdzLnBvcnQgfHwgcHJvY2Vzcy5lbnYuUE9SVCB8fCA4MDgwLAogICAgaG9zdDogYXJncy5ob3N0IHx8IHByb2Nlc3MuZW52LkhPU1QgfHwgJzEyNy4wLjAuMScsCiAgfSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgZW5zdXJlRGF0YURpcigpOwogIGNvbnN0IGFyZ3MgPSBwYXJzZUFyZ3MocHJvY2Vzcy5hcmd2LnNsaWNlKDIpKTsKICBjb25zdCBjbWQgPSBhcmdzLl9bMF07CgogIGlmICghY21kIHx8IGNtZCA9PT0gJ2hlbHAnIHx8IGNtZCA9PT0gJy0taGVscCcpIHsKICAgIGNvbnNvbGUubG9nKGBGYXR3YVFBIEFyY2hpdmVyCgpDb21tYW5kczoKICBub2RlIGNsaS5qcyBjYXRhbG9nIFstLWZvcmNlXSAgICAgICAgICAgICAgICAgIHNpdGUgc2UgY2F0YWxvZyBiYW5heWVpbgogIG5vZGUgY2xpLmpzIGNhdGVnb3JpZXMgICAgICAgICAgICAgICAgICAgICAgICAgY2F0ZWdvcmllcyBraSBmZWhyaXN0CiAgbm9kZSBjbGkuanMgc2VhcmNoICI8dGV4dD4iIFstLWNhdGVnb3J5IHNsdWddICBmYXRhd2Egc2VhcmNoIGthcmVpbgogIG5vZGUgY2xpLmpzIGRvd25sb2FkIC0tY2F0ZWdvcnkgbmFtYXogWy0tbGltaXQgNTBdIC0tb3V0IG5hbWF6LnBkZgogIG5vZGUgY2xpLmpzIGRvd25sb2FkIC0tYWxsIC0tcGVyLWNhdGVnb3J5IC0tb3V0ZGlyIG91dHB1dAogIG5vZGUgY2xpLmpzIGRvd25sb2FkIC0tdXJsIDxmYXR3YS11cmw+IC0tb3V0IGVrLnBkZgogIG5vZGUgY2xpLmpzIHNlcnZlIFstLXBvcnQgODA4MF0gICAgICAgICAgICAgICAgd2ViIFVJIGNoYWxheWVpbgoKT3B0aW9uczoKICAtLWNvbmN1cnJlbmN5IE4gICBlayB3YXF0IG1lIGtpdG5pIHJlcXVlc3RzIChkZWZhdWx0IDMtNCkKICAtLW9mZnNldCBOICAgICAgICBsaXN0IG1lIHNlIE4gY2hob3Iga2FyIHNodXJ1IGthcmVpbgogIC0tZm9yY2UgICAgICAgICAgIGphZ2FoIGtpIHdhcm5pbmcgaWdub3JlIGthcmVpbgogIC0ta2VlcC10ZW1wICAgICAgIHRlbXAgZmlsZXMgbmEgZGVsZXRlIGthcmVpbgogIC0tbm8tdW5pZm9ybSAgICAgIHBhZ2VzIGtvIEE0IHBhciBmaXQgbmEga2FyZWluIChvcmlnaW5hbCBwYWdlIHNpemVzKQogIC0tbm8tY292ZXIgICAgICAgIHNodXJ1IG1lIHVud2FuIHdhcmFxIG5hIGJhbmF5ZWluCiAgLS1uby10b2MgICAgICAgICAgc2h1cnUgbWUgVXJkdSBmZWhyaXN0IG5hIGJhbmF5ZWluCiAgLS1uby1wYWdlLW51bWJlcnMgUERGIGtlIHBhZ2VzIHBhciBudW1iZXIgbmEgbGFnYXllaW4KYCk7CiAgICByZXR1cm47CiAgfQoKICBpZiAoY21kID09PSAnY2F0YWxvZycpIHJldHVybiBjbWRDYXRhbG9nKGFyZ3MpOwogIGlmIChjbWQgPT09ICdjYXRlZ29yaWVzJykgcmV0dXJuIGNtZENhdGVnb3JpZXMoYXJncyk7CiAgaWYgKGNtZCA9PT0gJ3NlYXJjaCcpIHJldHVybiBjbWRTZWFyY2goYXJncyk7CiAgaWYgKGNtZCA9PT0gJ2Rvd25sb2FkJykgcmV0dXJuIGNtZERvd25sb2FkKGFyZ3MpOwogIGlmIChjbWQgPT09ICdzZXJ2ZScpIHJldHVybiBjbWRTZXJ2ZShhcmdzKTsKCiAgY29uc29sZS5lcnJvcihgVW5rbm93biBjb21tYW5kOiAke2NtZH1gKTsKICBwcm9jZXNzLmV4aXRDb2RlID0gMTsKfQoKbWFpbigpLmNhdGNoKChlcnIpID0+IHsKICBjb25zb2xlLmVycm9yKGBcbkVycm9yOiAke2Vyci5tZXNzYWdlfWApOwogIHByb2Nlc3MuZXhpdENvZGUgPSAxOwp9KTsK
+#!/usr/bin/env node
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+
+const { buildCatalog } = require('./lib/build');
+const { loadCatalog, searchFatwas, ensureDataDir } = require('./lib/catalog');
+const { runJob, freeBytes } = require('./lib/job');
+const { isFatwaUrl, normalizeUrl, categoryFromUrl } = require('./lib/site');
+
+function parseArgs(argv) {
+  const args = { _: [] };
+  const add = (key, value) => {
+    if (args[key] === undefined) args[key] = value;
+    else if (Array.isArray(args[key])) args[key].push(value);
+    else args[key] = [args[key], value];
+  };
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (a.startsWith('--')) {
+      const eq = a.indexOf('=');
+      if (eq !== -1) {
+        add(a.slice(2, eq), a.slice(eq + 1));
+      } else {
+        const key = a.slice(2);
+        const next = argv[i + 1];
+        if (next !== undefined && !next.startsWith('--')) {
+          add(key, next);
+          i++;
+        } else {
+          add(key, true);
+        }
+      }
+    } else {
+      args._.push(a);
+    }
+  }
+  return args;
+}
+
+function toArray(v) {
+  if (v === undefined) return [];
+  return Array.isArray(v) ? v : [v];
+}
+
+function fmtBytes(n) {
+  if (!n) return '0 MB';
+  if (n > 1024 * 1024 * 1024) return `${(n / 1024 / 1024 / 1024).toFixed(2)} GB`;
+  return `${(n / 1024 / 1024).toFixed(1)} MB`;
+}
+
+function printProgress(p) {
+  if (p.phase === 'catalog') {
+    const cat = p.category ? ` | ${p.category}` : '';
+    process.stderr.write(
+      `\r[catalog] categories ${p.categoriesDone || 0}/${p.categoriesTotal || '?'} | ` +
+        `fatawa ${p.fatwas || 0}${cat}          `
+    );
+    if (p.step === 'done') process.stderr.write('\n');
+    return;
+  }
+  if (p.phase === 'downloading' || p.phase === 'merging') {
+    const group = p.group ? ` | ${p.group}` : '';
+    process.stderr.write(
+      `\r[${p.phase}] ${p.done}/${p.total} | fail ${p.failed} | ${fmtBytes(p.bytes)}${group}          `
+    );
+  }
+  if (p.phase === 'done' || p.phase === 'error') {
+    process.stderr.write(`\r[${p.phase}] ${p.done}/${p.total} | fail ${p.failed}\n`);
+  }
+}
+
+async function cmdCatalog(args) {
+  const existing = loadCatalog();
+  if (existing && !args.force) {
+    console.log(
+      `Catalog pehle se maujood hai: ${existing.total} fatawa, ${existing.categories.length} categories.`
+    );
+    console.log('Dobara banane ke liye: node cli.js catalog --force');
+    return;
+  }
+  console.log('Catalog ban raha hai... (site se listing pages parhi ja rahi hain)');
+  const catalog = await buildCatalog({ concurrency: Number(args.concurrency) || 3, onProgress: printProgress });
+  console.log(`\nMukammal: ${catalog.total} fatawa, ${catalog.categories.length} categories.`);
+  console.log('File: data/catalog.json');
+}
+
+async function cmdCategories() {
+  const catalog = loadCatalog();
+  if (!catalog) return console.error('Pehle catalog banayein: node cli.js catalog');
+  for (const c of catalog.categories) {
+    const n = String(c.count ?? '').padStart(5);
+    console.log(`${n}  ${c.slug.padEnd(32)} ${c.name}`);
+  }
+}
+
+async function cmdSearch(args) {
+  const catalog = loadCatalog();
+  if (!catalog) return console.error('Pehle catalog banayein: node cli.js catalog');
+  const q = args._.slice(1).join(' ') || args.q || '';
+  const { total, items } = searchFatwas(catalog, {
+    q,
+    category: args.category || '',
+    limit: Number(args.limit) || 50,
+    offset: Number(args.offset) || 0,
+  });
+  console.log(`Total: ${total}`);
+  for (const f of items) {
+    console.log(`- ${f.title}\n  ${f.url}  [${f.category}]`);
+  }
+}
+
+async function cmdDownload(args) {
+  const catalog = loadCatalog();
+  if (!catalog) return console.error('Pehle catalog banayein: node cli.js catalog');
+
+  let items = [];
+  const urls = toArray(args.url).map(normalizeUrl).filter(Boolean);
+
+  if (args.all) {
+    items = catalog.fatwas.slice();
+  } else if (args.category) {
+    items = catalog.fatwas.filter(
+      (f) =>
+        (Array.isArray(f.categories) && f.categories.includes(args.category)) ||
+        (!Array.isArray(f.categories) && f.category === args.category)
+    );
+  } else if (args.q) {
+    items = searchFatwas(catalog, { q: args.q, category: args.category || '', limit: 1e9 }).items;
+  } else if (!urls.length) {
+    console.error(
+      'Selection dein: --all | --category <slug> | --q "<text>" | --url <fatwa-url> (ek se zyada baar)'
+    );
+    process.exitCode = 1;
+    return;
+  }
+
+  for (const u of urls) {
+    if (!isFatwaUrl(u)) {
+      console.error(`Ghalat fatwa URL: ${u}`);
+      process.exitCode = 1;
+      return;
+    }
+    if (!items.some((x) => x.url === u)) {
+      items.push({ url: u, title: '', category: categoryFromUrl(u), date: null });
+    }
+  }
+
+  const offset = Number(args.offset) || 0;
+  const limit = args.limit ? Number(args.limit) : Infinity;
+  items = items.slice(offset, offset + limit);
+
+  if (!items.length) {
+    console.error('Koi fatwa select nahi hua.');
+    process.exitCode = 1;
+    return;
+  }
+
+  const perCategory = Boolean(args['per-category']);
+  let outDir = path.resolve(args.outdir || 'output');
+  if (args.out && path.dirname(String(args.out)) !== '.') {
+    outDir = path.resolve(path.dirname(String(args.out)));
+  }
+  const name = args.out ? path.basename(String(args.out), '.pdf') : `fatawa-${Date.now()}`;
+
+  console.log(`Selected: ${items.length} fatwe`);
+  const free = freeBytes(outDir);
+  if (free !== null) {
+    console.log(
+      `Free space: ${fmtBytes(free)} | andaza: ${fmtBytes(items.length * 1.15 * 1024 * 1024)} (output)`
+    );
+  }
+
+  const result = await runJob({
+    items,
+    mode: perCategory ? 'per-category' : 'single',
+    name,
+    outDir,
+    concurrency: Number(args.concurrency) || 3,
+    force: Boolean(args.force),
+    keepTemp: Boolean(args['keep-temp']),
+    uniform: !args['no-uniform'],
+    cover: !args['no-cover'],
+    toc: !args['no-toc'],
+    pageNumbers: !args['no-page-numbers'],
+    onProgress: printProgress,
+  });
+
+  console.log('\nNatije:');
+  for (const o of result.outputs) {
+    console.log(`- ${o.name}: ${o.pages} pages, ${fmtBytes(o.bytes)} (${o.items} fatwe)`);
+  }
+  if (result.errors.length) {
+    console.log(`\nFail hue: ${result.errors.length}`);
+    for (const e of result.errors.slice(0, 20)) console.log(`  ! ${e.url || e.group}: ${e.error}`);
+  }
+}
+
+async function cmdServe(args) {
+  const { startServer } = require('./server');
+  // hosting (Render / cPanel / Docker / VPS) PORT aur HOST env se deti hai.
+  // cPanel/Passenger PORT mein unix socket path deta hai — startServer usay bhi samajhta hai.
+  await startServer({
+    port: args.port || process.env.PORT || 8080,
+    host: args.host || process.env.HOST || '127.0.0.1',
+  });
+}
+
+async function main() {
+  ensureDataDir();
+  const args = parseArgs(process.argv.slice(2));
+  const cmd = args._[0];
+
+  if (!cmd || cmd === 'help' || cmd === '--help') {
+    console.log(`FatwaQA Archiver
+
+Commands:
+  node cli.js catalog [--force]                  site se catalog banayein
+  node cli.js categories                         categories ki fehrist
+  node cli.js search "<text>" [--category slug]  fatawa search karein
+  node cli.js download --category namaz [--limit 50] --out namaz.pdf
+  node cli.js download --all --per-category --outdir output
+  node cli.js download --url <fatwa-url> --out ek.pdf
+  node cli.js serve [--port 8080]                web UI chalayein
+
+Options:
+  --concurrency N   ek waqt me kitni requests (default 3-4)
+  --offset N        list me se N chhor kar shuru karein
+  --force           jagah ki warning ignore karein
+  --keep-temp       temp files na delete karein
+  --no-uniform      pages ko A4 par fit na karein (original page sizes)
+  --no-cover        shuru me unwan waraq na banayein
+  --no-toc          shuru me Urdu fehrist na banayein
+  --no-page-numbers PDF ke pages par number na lagayein
+`);
+    return;
+  }
+
+  if (cmd === 'catalog') return cmdCatalog(args);
+  if (cmd === 'categories') return cmdCategories(args);
+  if (cmd === 'search') return cmdSearch(args);
+  if (cmd === 'download') return cmdDownload(args);
+  if (cmd === 'serve') return cmdServe(args);
+
+  console.error(`Unknown command: ${cmd}`);
+  process.exitCode = 1;
+}
+
+main().catch((err) => {
+  console.error(`\nError: ${err.message}`);
+  process.exitCode = 1;
+});

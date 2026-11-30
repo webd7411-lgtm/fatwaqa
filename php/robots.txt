@@ -1,1 +1,8 @@
-IyBGYXR3YVFBIEFyY2hpdmVyCiMKIyBEZWZhdWx0OiBzZWFyY2ggZW5naW5lcyBzZSBjaGh1cGF5YSBnYXlhIGhhaSAoY29weXJpZ2h0IG1hdGVyaWFsKS4KIyBBZ2FyIGFhcCBjaGFodGUgaGFpbiBrZSBHb29nbGUgcGFyIGJoaSBhYXllLCB0byBuZWVjaGUgd2FsaQojICJEaXNhbGxvdzogLyIgbGluZSBoYXRhIGRlaW4uCgpVc2VyLWFnZW50OiAqCkRpc2FsbG93OiAvCg==
+# FatwaQA Archiver
+#
+# Default: search engines se chhupaya gaya hai (copyright material).
+# Agar aap chahte hain ke Google par bhi aaye, to neeche wali
+# "Disallow: /" line hata dein.
+
+User-agent: *
+Disallow: /

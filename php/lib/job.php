@@ -1,1 +1,469 @@
-PD9waHAKLyoqIFBIUCBqb2IgZW5naW5lOiBjaG90ZSBiYXRjaGVzICsgYXV0by1yZXN1bWUgKG5vIGV4ZWMvY3JvbikuICovCgpyZXF1aXJlX29uY2UgX19ESVJfXyAuICcvcGRmbWVyZ2UucGhwJzsKcmVxdWlyZV9vbmNlIF9fRElSX18gLiAnL3NpdGUucGhwJzsKcmVxdWlyZV9vbmNlIF9fRElSX18gLiAnL2h0dHAucGhwJzsKCmRlZmluZSgnRlFfVFRMX0hPVVJTJywgMjQpOwpkZWZpbmUoJ0ZRX0lURU1fREVMQVlfVVMnLCAyMDAwMDAwKTsgIC8vIGhhciBmYXR3ZSBrZSBiZWVjaCAycwpkZWZpbmUoJ0ZRX0JBVENIX1NJWkUnLCAxMCk7ICAgICAgICAgIC8vIGhhciBiYXRjaCBtZSAxMCBmYXR3ZQpkZWZpbmUoJ0ZRX0JBVENIX0NPT0xET1dOJywgMTgwKTsgICAgIC8vIGJhdGNoIGtlIGJhYWQgMyBtaW51dGUKZGVmaW5lKCdGUV9CTE9DS19DT09MRE9XTicsIDE4MDApOyAgICAvLyBjb25uZWN0aW9uIHJlZnVzZSBwYXIgMzAgbWludXRlCmRlZmluZSgnRlFfUkVUUllfQ09PTERPV04nLCA2MCk7ICAgICAgLy8gcGVobGkgcmVmdXNhbCBrZSBiYWFkIDEgbWludXRlCgpmdW5jdGlvbiBmcV9lbnN1cmVfZGlycyhzdHJpbmcgJHJvb3QpOiB2b2lkCnsKICAgIGZvcmVhY2ggKFsnZGF0YScsICdkYXRhL2pvYnMnLCAnZGF0YS9vdXRwdXQnLCAnZGF0YS90bXAnXSBhcyAkZGlyKSB7CiAgICAgICAgJHBhdGggPSAkcm9vdCAuICcvJyAuICRkaXI7CiAgICAgICAgaWYgKCFpc19kaXIoJHBhdGgpKSBAbWtkaXIoJHBhdGgsIDA3NzcsIHRydWUpOwogICAgfQp9CgovKiogQWRob29yYS9jb3JydXB0IFBERiBwYWthZG5lIGtlIGxpeWU6IGhlYWRlciArIHRhaWwgZG9ubyBjaGVjay4gKi8KZnVuY3Rpb24gZnFfcGRmX2lzX3ZhbGlkKHN0cmluZyAkZmlsZSk6IGJvb2wKewogICAgaWYgKCFpc19maWxlKCRmaWxlKSkgcmV0dXJuIGZhbHNlOwogICAgJHNpemUgPSBmaWxlc2l6ZSgkZmlsZSk7CiAgICBpZiAoJHNpemUgPT09IGZhbHNlIHx8ICRzaXplIDwgNjQpIHJldHVybiBmYWxzZTsKCiAgICAkZnAgPSBAZm9wZW4oJGZpbGUsICdyYicpOwogICAgaWYgKCEkZnApIHJldHVybiBmYWxzZTsKCiAgICAkaGVhZCA9IGZyZWFkKCRmcCwgNSk7CiAgICAkdGFpbE9mZnNldCA9ICRzaXplID4gNDA5NiA/ICRzaXplIC0gNDA5NiA6IDA7CiAgICBmc2VlaygkZnAsICR0YWlsT2Zmc2V0KTsKICAgICR0YWlsID0gZnJlYWQoJGZwLCAkc2l6ZSAtICR0YWlsT2Zmc2V0KTsKICAgIGZjbG9zZSgkZnApOwoKICAgIHJldHVybiBzdHJwb3MoJGhlYWQsICclUERGJykgPT09IDAgJiYgc3RycG9zKCR0YWlsLCAnJSVFT0YnKSAhPT0gZmFsc2U7Cn0KCmZ1bmN0aW9uIGZxX3Nhbml0aXplKHN0cmluZyAkbmFtZSwgc3RyaW5nICRmYWxsYmFjayA9ICdmYXRhd2EnKTogc3RyaW5nCnsKICAgICRuYW1lID0gcHJlZ19yZXBsYWNlKCcjW1xcLzoqPyI8PnxcblxyXHRdKyMnLCAnLScsICRuYW1lKTsKICAgICRuYW1lID0gcHJlZ19yZXBsYWNlKCcjXHMrIycsICcgJywgJG5hbWUpOwogICAgJG5hbWUgPSB0cmltKCRuYW1lLCAiIC4tXHRcblxyXDBceDBCIik7CiAgICAkbmFtZSA9IG1iX3N1YnN0cigkbmFtZSwgMCwgMTAwKTsKICAgIHJldHVybiAkbmFtZSAhPT0gJycgPyAkbmFtZSA6ICRmYWxsYmFjazsKfQoKZnVuY3Rpb24gZnFfam9iX3BhdGgoc3RyaW5nICRyb290LCBzdHJpbmcgJGlkKTogc3RyaW5nCnsKICAgIC8vIGlkIHNpcmYgaGV4IGhhaSDigJQgcGF0aCB0cmF2ZXJzYWwgbXVta2luIG5haGkKICAgIHJldHVybiAkcm9vdCAuICcvZGF0YS9qb2JzLycgLiBwcmVnX3JlcGxhY2UoJy9bXmEtekEtWjAtOV8tXS8nLCAnJywgJGlkKSAuICcuanNvbic7Cn0KCmZ1bmN0aW9uIGZxX2pvYl9zYXZlKHN0cmluZyAkcm9vdCwgYXJyYXkgJiRqb2IpOiB2b2lkCnsKICAgICRqb2JbJ3VwZGF0ZWRBdCddID0gZ21kYXRlKCdjJyk7CiAgICBmcV9lbnN1cmVfZGlycygkcm9vdCk7CiAgICAkcGF0aCA9IGZxX2pvYl9wYXRoKCRyb290LCAkam9iWydpZCddKTsKICAgICR0bXAgPSAkcGF0aCAuICcudG1wJzsKICAgIGZpbGVfcHV0X2NvbnRlbnRzKCR0bXAsIGpzb25fZW5jb2RlKCRqb2IsIEpTT05fVU5FU0NBUEVEX1VOSUNPREUgfCBKU09OX1VORVNDQVBFRF9TTEFTSEVTKSk7CiAgICByZW5hbWUoJHRtcCwgJHBhdGgpOwp9CgpmdW5jdGlvbiBmcV9qb2JfbG9hZChzdHJpbmcgJHJvb3QsIHN0cmluZyAkaWQpOiA/YXJyYXkKewogICAgJHBhdGggPSBmcV9qb2JfcGF0aCgkcm9vdCwgJGlkKTsKICAgIGlmICghaXNfZmlsZSgkcGF0aCkpIHJldHVybiBudWxsOwogICAgJGpvYiA9IGpzb25fZGVjb2RlKGZpbGVfZ2V0X2NvbnRlbnRzKCRwYXRoKSwgdHJ1ZSk7CiAgICByZXR1cm4gaXNfYXJyYXkoJGpvYikgPyAkam9iIDogbnVsbDsKfQoKZnVuY3Rpb24gZnFfcHVibGljX2pvYihhcnJheSAkam9iKTogYXJyYXkKewogICAgJG91dHB1dHMgPSBbXTsKICAgIGZvcmVhY2ggKCRqb2JbJ291dHB1dHMnXSA/PyBbXSBhcyAkaSA9PiAkbykgewogICAgICAgICRvdXRwdXRzW10gPSBbCiAgICAgICAgICAgICdpbmRleCcgPT4gJGksCiAgICAgICAgICAgICduYW1lJyA9PiAkb1snbmFtZSddLAogICAgICAgICAgICAncGFnZXMnID0+ICRvWydwYWdlcyddLAogICAgICAgICAgICAnYnl0ZXMnID0+ICRvWydieXRlcyddLAogICAgICAgICAgICAnaXRlbXMnID0+ICRvWydpdGVtcyddLAogICAgICAgICAgICAnY2F0ZWdvcnknID0+ICRvWydjYXRlZ29yeSddID8/IG51bGwsCiAgICAgICAgICAgICd1cmwnID0+ICcvYXBpL2pvYnMvJyAuICRqb2JbJ2lkJ10gLiAnL2Rvd25sb2FkLycgLiAkaSwKICAgICAgICAgICAgJ2Rvd25sb2FkZWQnID0+ICFlbXB0eSgkb1snZG93bmxvYWRlZCddKSB8fCBlbXB0eSgkb1sncGF0aCddKSB8fCAhaXNfZmlsZSgkb1sncGF0aCddKSwKICAgICAgICBdOwogICAgfQogICAgcmV0dXJuIFsKICAgICAgICAnaWQnID0+ICRqb2JbJ2lkJ10sCiAgICAgICAgJ3N0YXR1cycgPT4gJGpvYlsnc3RhdHVzJ10sCiAgICAgICAgJ3BoYXNlJyA9PiAkam9iWydwaGFzZSddLAogICAgICAgICd0b3RhbCcgPT4gJGpvYlsndG90YWwnXSwKICAgICAgICAnZG9uZScgPT4gJGpvYlsnZG9uZSddLAogICAgICAgICdmYWlsZWQnID0+ICRqb2JbJ2ZhaWxlZCddLAogICAgICAgICdza2lwcGVkJyA9PiAoaW50KSgkam9iWydza2lwcGVkJ10gPz8gMCksCiAgICAgICAgJ3dhaXRpbmdVbnRpbCcgPT4gKGludCltYXgoKGludCkoJGpvYlsnY29vbGRvd25VbnRpbCddID8/IDApLCAoaW50KSgkam9iWydibG9ja2VkVW50aWwnXSA/PyAwKSksCiAgICAgICAgJ2J5dGVzJyA9PiAkam9iWydieXRlcyddLAogICAgICAgICdjdXJyZW50JyA9PiAkam9iWydjdXJyZW50J10sCiAgICAgICAgJ291dHB1dHMnID0+ICRvdXRwdXRzLAogICAgICAgICdlcnJvcnMnID0+IGFycmF5X3NsaWNlKCRqb2JbJ2Vycm9ycyddID8/IFtdLCAtMjApLAogICAgICAgICdlcnJvcicgPT4gJGpvYlsnZXJyb3InXSA/PyBudWxsLAogICAgICAgICdzdGFydGVkQXQnID0+ICRqb2JbJ3N0YXJ0ZWRBdCddLAogICAgICAgICd1cGRhdGVkQXQnID0+ICRqb2JbJ3VwZGF0ZWRBdCddLAogICAgXTsKfQoKZnVuY3Rpb24gZnFfZGV0YWlsKHN0cmluZyAkcm9vdCwgc3RyaW5nICR1cmwpOiBhcnJheQp7CiAgICBmcV9lbnN1cmVfZGlycygkcm9vdCk7CiAgICAkY2FjaGVGaWxlID0gJHJvb3QgLiAnL2RhdGEvZGV0YWlscy5qc29uJzsKICAgICRjYWNoZSA9IFtdOwogICAgaWYgKGlzX2ZpbGUoJGNhY2hlRmlsZSkpIHsKICAgICAgICAkY2FjaGUgPSBqc29uX2RlY29kZShmaWxlX2dldF9jb250ZW50cygkY2FjaGVGaWxlKSwgdHJ1ZSkgPzogW107CiAgICB9CiAgICBpZiAoIWVtcHR5KCRjYWNoZVskdXJsXVsnZG93bmxvYWQnXSkpIHJldHVybiAkY2FjaGVbJHVybF07CgogICAgJGh0bWwgPSBmcV9mZXRjaF90ZXh0KCR1cmwpOwogICAgJHBhcnNlZCA9IGZxX3BhcnNlX2RldGFpbCgkaHRtbCk7CiAgICBpZiAoISRwYXJzZWRbJ2Rvd25sb2FkcyddKSB0aHJvdyBuZXcgUnVudGltZUV4Y2VwdGlvbignaXMgZmF0d2UgbWUgZG93bmxvYWQgbGluayBuYWhpIG1pbGEnKTsKICAgICRyZWNvcmQgPSBbCiAgICAgICAgJ3RpdGxlJyA9PiAkcGFyc2VkWyd0aXRsZSddLAogICAgICAgICdkb3dubG9hZCcgPT4gJHBhcnNlZFsnZG93bmxvYWRzJ11bMF0sCiAgICAgICAgJ2Rvd25sb2FkcycgPT4gJHBhcnNlZFsnZG93bmxvYWRzJ10sCiAgICAgICAgJ2F0JyA9PiBnbWRhdGUoJ2MnKSwKICAgIF07CiAgICAkY2FjaGVbJHVybF0gPSAkcmVjb3JkOwogICAgJHRtcCA9ICRjYWNoZUZpbGUgLiAnLnRtcCc7CiAgICBmaWxlX3B1dF9jb250ZW50cygkdG1wLCBqc29uX2VuY29kZSgkY2FjaGUsIEpTT05fVU5FU0NBUEVEX1VOSUNPREUgfCBKU09OX1VORVNDQVBFRF9TTEFTSEVTKSk7CiAgICBAcmVuYW1lKCR0bXAsICRjYWNoZUZpbGUpOwogICAgcmV0dXJuICRyZWNvcmQ7Cn0KCmZ1bmN0aW9uIGZxX2pwZWdfaW5mbyhzdHJpbmcgJGJ5dGVzKTogP2FycmF5CnsKICAgICRsZW4gPSBzdHJsZW4oJGJ5dGVzKTsKICAgICRpID0gMjsKICAgIHdoaWxlICgkaSA8ICRsZW4pIHsKICAgICAgICBpZiAoJGJ5dGVzWyRpXSAhPT0gIlx4RkYiKSB7ICRpKys7IGNvbnRpbnVlOyB9CiAgICAgICAgd2hpbGUgKCRpIDwgJGxlbiAmJiAkYnl0ZXNbJGldID09PSAiXHhGRiIpICRpKys7CiAgICAgICAgaWYgKCRpID49ICRsZW4pIGJyZWFrOwogICAgICAgICRtYXJrZXIgPSBvcmQoJGJ5dGVzWyRpKytdKTsKICAgICAgICBpZiAoJG1hcmtlciA9PT0gMHgwMSB8fCAoJG1hcmtlciA+PSAweEQwICYmICRtYXJrZXIgPD0gMHhENykpIGNvbnRpbnVlOwogICAgICAgIGlmICgkbWFya2VyID09PSAweEQ4IHx8ICRtYXJrZXIgPT09IDB4RDkgfHwgJG1hcmtlciA9PT0gMHhEQSkgYnJlYWs7CiAgICAgICAgaWYgKCRpICsgMiA+ICRsZW4pIGJyZWFrOwogICAgICAgICRzZWdsZW4gPSB1bnBhY2soJ24nLCBzdWJzdHIoJGJ5dGVzLCAkaSwgMikpWzFdOwogICAgICAgIGlmICgkc2VnbGVuIDwgMikgYnJlYWs7CiAgICAgICAgaWYgKGluX2FycmF5KCRtYXJrZXIsIFsweEMwLCAweEMxLCAweEMyLCAweEMzLCAweEM1LCAweEM2LCAweEM3LCAweEM5LCAweENBLCAweENCLCAweENELCAweENFLCAweENGXSwgdHJ1ZSkpIHsKICAgICAgICAgICAgaWYgKCRpICsgOCA+ICRsZW4pIHJldHVybiBudWxsOwogICAgICAgICAgICAkaCA9IHVucGFjaygnbicsIHN1YnN0cigkYnl0ZXMsICRpICsgMywgMikpWzFdOwogICAgICAgICAgICAkdyA9IHVucGFjaygnbicsIHN1YnN0cigkYnl0ZXMsICRpICsgNSwgMikpWzFdOwogICAgICAgICAgICAkY29tcHMgPSBvcmQoJGJ5dGVzWyRpICsgN10pOwogICAgICAgICAgICByZXR1cm4gWyR3LCAkaCwgJGNvbXBzXTsKICAgICAgICB9CiAgICAgICAgJGkgKz0gJHNlZ2xlbjsKICAgIH0KICAgIHJldHVybiBudWxsOwp9CgovKiogSlBHL1BORyBmYXR3ZSBrbyBiaGkgQTQgUERGIGJhbmEgZGV0YSBoYWkgKEdEIHphcm9vcmkgbmFoaSkuICovCmZ1bmN0aW9uIGZxX2ltYWdlX3BkZihzdHJpbmcgJGZpbGUpOiBzdHJpbmcKewogICAgJGJ5dGVzID0gZmlsZV9nZXRfY29udGVudHMoJGZpbGUpOwogICAgaWYgKCRieXRlcyA9PT0gZmFsc2UpIHRocm93IG5ldyBSdW50aW1lRXhjZXB0aW9uKCdJbWFnZSBuYWhpIHBhZGhpIGdheWknKTsKCiAgICBpZiAoc3Vic3RyKCRieXRlcywgMCwgMikgPT09ICJceEZGXHhEOCIpIHsKICAgICAgICAkaW5mbyA9IGZxX2pwZWdfaW5mbygkYnl0ZXMpOwogICAgICAgIGlmICghJGluZm8pIHRocm93IG5ldyBSdW50aW1lRXhjZXB0aW9uKCdKUEVHIHNhbXBsZSBnaGFsYXQgaGFpJyk7CiAgICAgICAgWyR3LCAkaCwgJGNvbXBzXSA9ICRpbmZvOwogICAgICAgICRqcGVnID0gJGJ5dGVzOwogICAgfSBlbHNlaWYgKHN1YnN0cigkYnl0ZXMsIDAsIDgpID09PSAiXHg4OVBOR1xyXG5ceDFhXG4iKSB7CiAgICAgICAgaWYgKCFmdW5jdGlvbl9leGlzdHMoJ2ltYWdlY3JlYXRlZnJvbXBuZycpKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBSdW50aW1lRXhjZXB0aW9uKCdQTkcga2UgbGl5ZSBHRCBleHRlbnNpb24gY2hhaGl5ZSAoeWEgUERGIHZlcnNpb24gaXN0ZW1hbCBrYXJlaW4pJyk7CiAgICAgICAgfQogICAgICAgICRpbSA9IEBpbWFnZWNyZWF0ZWZyb21wbmcoJGZpbGUpOwogICAgICAgIGlmICghJGltKSB0aHJvdyBuZXcgUnVudGltZUV4Y2VwdGlvbignUE5HIG5haGkga2h1bCBzYWthJyk7CiAgICAgICAgaWYgKGZ1bmN0aW9uX2V4aXN0cygnaW1hZ2VwYWxldHRldG90cnVlY29sb3InKSkgaW1hZ2VwYWxldHRldG90cnVlY29sb3IoJGltKTsKICAgICAgICBpbWFnZWFscGhhYmxlbmRpbmcoJGltLCBmYWxzZSk7CiAgICAgICAgaW1hZ2VzYXZlYWxwaGEoJGltLCBmYWxzZSk7CiAgICAgICAgb2Jfc3RhcnQoKTsKICAgICAgICBpbWFnZWpwZWcoJGltLCBudWxsLCA4OCk7CiAgICAgICAgJGpwZWcgPSBvYl9nZXRfY2xlYW4oKTsKICAgICAgICBpbWFnZWRlc3Ryb3koJGltKTsKICAgICAgICAkaW5mbyA9IGZxX2pwZWdfaW5mbygkanBlZyk7CiAgICAgICAgaWYgKCEkaW5mbykgdGhyb3cgbmV3IFJ1bnRpbWVFeGNlcHRpb24oJ1BORyBjb252ZXJ0IG5haGkgaHVhJyk7CiAgICAgICAgWyR3LCAkaCwgJGNvbXBzXSA9ICRpbmZvOwogICAgfSBlbHNlIHsKICAgICAgICB0aHJvdyBuZXcgUnVudGltZUV4Y2VwdGlvbignU2lyZiBQREYvSlBHL1BORyBzdXBwb3J0IGhhaW4nKTsKICAgIH0KCiAgICAkY29sb3JTcGFjZSA9ICRjb21wcyA9PT0gMSA/ICcvRGV2aWNlR3JheScgOiAoJGNvbXBzID09PSA0ID8gJy9EZXZpY2VDTVlLJyA6ICcvRGV2aWNlUkdCJyk7CiAgICAkbWFyZ2luID0gUERGX01BUkdJTjsKICAgICRzY2FsZSA9IG1pbigoQTRfVyAtIDIgKiAkbWFyZ2luKSAvICR3LCAoQTRfSCAtIDIgKiAkbWFyZ2luKSAvICRoKTsKICAgICR0eCA9ICRtYXJnaW4gKyAoKEE0X1cgLSAyICogJG1hcmdpbikgLSAkc2NhbGUgKiAkdykgLyAyOwogICAgJHR5ID0gJG1hcmdpbiArICgoQTRfSCAtIDIgKiAkbWFyZ2luKSAtICRzY2FsZSAqICRoKSAvIDI7CiAgICAkY29udGVudCA9IHNwcmludGYoInEgJS40ZiAwIDAgJS40ZiAlLjRmICUuNGYgY20gL0ltMCBEbyBRXG4iLCAkc2NhbGUsICRzY2FsZSwgJHR4LCAkdHkpOwoKICAgICRvYmplY3RzID0gWwogICAgICAgIDEgPT4gJzw8IC9UeXBlIC9DYXRhbG9nIC9QYWdlcyAyIDAgUiA+PicsCiAgICAgICAgMiA9PiAnPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4nLAogICAgICAgIDMgPT4gJzw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgJyAuIEE0X1cgLiAnICcgLiBBNF9IIC4gJ10gJwogICAgICAgICAgICAuICcvUmVzb3VyY2VzIDw8IC9YT2JqZWN0IDw8IC9JbTAgNCAwIFIgPj4gPj4gL0NvbnRlbnRzIDUgMCBSID4+JywKICAgICAgICA0ID0+ICc8PCAvVHlwZSAvWE9iamVjdCAvU3VidHlwZSAvSW1hZ2UgL1dpZHRoICcgLiAkdyAuICcgL0hlaWdodCAnIC4gJGgKICAgICAgICAgICAgLiAnIC9Db2xvclNwYWNlICcgLiAkY29sb3JTcGFjZSAuICcgL0JpdHNQZXJDb21wb25lbnQgOCAvRmlsdGVyIC9EQ1REZWNvZGUgL0xlbmd0aCAnIC4gc3RybGVuKCRqcGVnKQogICAgICAgICAgICAuICIgPj5cbnN0cmVhbVxuIiAuICRqcGVnIC4gIlxuZW5kc3RyZWFtIiwKICAgICAgICA1ID0+ICc8PCAvTGVuZ3RoICcgLiBzdHJsZW4oJGNvbnRlbnQpIC4gIiA+Plxuc3RyZWFtXG4iIC4gJGNvbnRlbnQgLiAnZW5kc3RyZWFtJywKICAgIF07CiAgICByZXR1cm4gcG1fd3JpdGVfcGRmKCRvYmplY3RzKTsKfQoKZnVuY3Rpb24gZnFfY3JlYXRlX2pvYihzdHJpbmcgJHJvb3QsIGFycmF5ICR1cmxzLCBzdHJpbmcgJG1vZGUsIHN0cmluZyAkbmFtZSk6IGFycmF5CnsKICAgIGZxX2Vuc3VyZV9kaXJzKCRyb290KTsKICAgICRpZCA9IGJpbjJoZXgocmFuZG9tX2J5dGVzKDYpKTsKICAgICRpdGVtcyA9IFtdOwogICAgZm9yZWFjaCAoJHVybHMgYXMgJHVybCkgewogICAgICAgICRpdGVtc1tdID0gWwogICAgICAgICAgICAndXJsJyA9PiAkdXJsLAogICAgICAgICAgICAndGl0bGUnID0+ICcnLAogICAgICAgICAgICAnY2F0ZWdvcnknID0+IGZxX2NhdGVnb3J5X2Zyb21fdXJsKCR1cmwpLAogICAgICAgICAgICAnc3RhdHVzJyA9PiAncGVuZGluZycsCiAgICAgICAgXTsKICAgIH0KICAgICRqb2IgPSBbCiAgICAgICAgJ2lkJyA9PiAkaWQsCiAgICAgICAgJ3N0YXR1cycgPT4gJ3J1bm5pbmcnLAogICAgICAgICdwaGFzZScgPT4gJ3N0YXJ0aW5nJywKICAgICAgICAndG90YWwnID0+IGNvdW50KCRpdGVtcyksCiAgICAgICAgJ2RvbmUnID0+IDAsCiAgICAgICAgJ2ZhaWxlZCcgPT4gMCwKICAgICAgICAnc2tpcHBlZCcgPT4gMCwKICAgICAgICAnY29ubkZhaWxzJyA9PiAwLAogICAgICAgICdiYXRjaFNpemUnID0+IEZRX0JBVENIX1NJWkUsCiAgICAgICAgJ2JhdGNoRG9uZScgPT4gMCwKICAgICAgICAnY29vbGRvd25VbnRpbCcgPT4gMCwKICAgICAgICAnYmxvY2tlZFVudGlsJyA9PiAwLAogICAgICAgICdieXRlcycgPT4gMCwKICAgICAgICAnY3VycmVudCcgPT4gJycsCiAgICAgICAgJ291dHB1dHMnID0+IFtdLAogICAgICAgICdlcnJvcnMnID0+IFtdLAogICAgICAgICdlcnJvcicgPT4gbnVsbCwKICAgICAgICAnbW9kZScgPT4gJG1vZGUsCiAgICAgICAgJ25hbWUnID0+ICRuYW1lLAogICAgICAgICdpdGVtcycgPT4gJGl0ZW1zLAogICAgICAgICdzdGFydGVkQXQnID0+IGdtZGF0ZSgnYycpLAogICAgICAgICd1cGRhdGVkQXQnID0+IGdtZGF0ZSgnYycpLAogICAgXTsKICAgIGZxX2pvYl9zYXZlKCRyb290LCAkam9iKTsKICAgIHJldHVybiAkam9iOwp9CgpmdW5jdGlvbiBmcV9maW5pc2hfam9iKHN0cmluZyAkcm9vdCwgYXJyYXkgJiRqb2IpOiB2b2lkCnsKICAgICRqb2JbJ3BoYXNlJ10gPSAnbWVyZ2luZyc7CiAgICBmcV9qb2Jfc2F2ZSgkcm9vdCwgJGpvYik7CgogICAgJGdyb3VwcyA9IFtdOwogICAgZm9yZWFjaCAoJGpvYlsnaXRlbXMnXSBhcyAkaXRlbSkgewogICAgICAgIGlmICgkaXRlbVsnc3RhdHVzJ10gIT09ICdkb25lJyB8fCBlbXB0eSgkaXRlbVsnZmlsZSddKSkgY29udGludWU7CiAgICAgICAgJGtleSA9ICRqb2JbJ21vZGUnXSA9PT0gJ3Blci1jYXRlZ29yeScKICAgICAgICAgICAgPyAoJGl0ZW1bJ2NhdGVnb3J5J10gPzogJ211dGFmYXJpcScpCiAgICAgICAgICAgIDogZnFfc2FuaXRpemUoJGpvYlsnbmFtZSddLCAnZmF0YXdhJyk7CiAgICAgICAgJGdyb3Vwc1ska2V5XVtdID0gJGl0ZW07CiAgICB9CgogICAgJGZpbGVzVG9EZWxldGUgPSBbXTsKICAgIGZvcmVhY2ggKCRncm91cHMgYXMgJGtleSA9PiAkaXRlbXMpIHsKICAgICAgICAkZmlsZXMgPSBbXTsKICAgICAgICAkYmFkID0gW107CiAgICAgICAgZm9yZWFjaCAoJGl0ZW1zIGFzICRpdCkgewogICAgICAgICAgICAkZiA9IChzdHJpbmcpKCRpdFsnZmlsZSddID8/ICcnKTsKICAgICAgICAgICAgaWYgKCRmICE9PSAnJyAmJiBmcV9wZGZfaXNfdmFsaWQoJGYpKSB7CiAgICAgICAgICAgICAgICAkZmlsZXNbXSA9ICRmOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCRmICE9PSAnJyAmJiBpc19maWxlKCRmKSkgJGZpbGVzVG9EZWxldGVbXSA9ICRmOwogICAgICAgICAgICAkYmFkW10gPSBiYXNlbmFtZSgkZiAhPT0gJycgPyAkZiA6IChzdHJpbmcpKCRpdFsndXJsJ10gPz8gJ2l0ZW0nKSk7CiAgICAgICAgfQogICAgICAgIGlmICgkYmFkKSB7CiAgICAgICAgICAgICRqb2JbJ3NraXBwZWQnXSA9IChpbnQpKCRqb2JbJ3NraXBwZWQnXSA/PyAwKSArIGNvdW50KCRiYWQpOwogICAgICAgICAgICAkam9iWydlcnJvcnMnXVtdID0gWwogICAgICAgICAgICAgICAgJ2dyb3VwJyA9PiAka2V5LAogICAgICAgICAgICAgICAgJ2Vycm9yJyA9PiAnS2hhcmFiL2FkaG9vcmkgZmlsZShzKSBza2lwIGtpIGdheWk6ICcgLiBpbXBsb2RlKCcsICcsIGFycmF5X3NsaWNlKCRiYWQsIDAsIDUpKSwKICAgICAgICAgICAgXTsKICAgICAgICB9CiAgICAgICAgaWYgKCEkZmlsZXMpIHsKICAgICAgICAgICAgJGpvYlsnZmFpbGVkJ10rKzsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgICRtZXJnZWQgPSBwbV9tZXJnZSgkZmlsZXMpOwogICAgICAgICAgICAkYmFzZSA9IGZxX3Nhbml0aXplKChzdHJpbmcpJGtleSwgJ2ZhdGF3YScpOwogICAgICAgICAgICAkZmlsZU5hbWUgPSAkYmFzZSAuICcucGRmJzsKICAgICAgICAgICAgJHBhdGggPSAkcm9vdCAuICcvZGF0YS9vdXRwdXQvJyAuICRiYXNlIC4gJy0nIC4gc3Vic3RyKCRqb2JbJ2lkJ10sIC02KSAuICcucGRmJzsKICAgICAgICAgICAgZmlsZV9wdXRfY29udGVudHMoJHBhdGgsICRtZXJnZWRbJ3BkZiddKTsKICAgICAgICAgICAgJGpvYlsnb3V0cHV0cyddW10gPSBbCiAgICAgICAgICAgICAgICAnbmFtZScgPT4gJGZpbGVOYW1lLAogICAgICAgICAgICAgICAgJ3BhdGgnID0+ICRwYXRoLAogICAgICAgICAgICAgICAgJ3BhZ2VzJyA9PiAkbWVyZ2VkWydwYWdlcyddLAogICAgICAgICAgICAgICAgJ2J5dGVzJyA9PiBzdHJsZW4oJG1lcmdlZFsncGRmJ10pLAogICAgICAgICAgICAgICAgJ2l0ZW1zJyA9PiBjb3VudCgkZmlsZXMpLAogICAgICAgICAgICAgICAgJ2NhdGVnb3J5JyA9PiAkam9iWydtb2RlJ10gPT09ICdwZXItY2F0ZWdvcnknID8gJGtleSA6IG51bGwsCiAgICAgICAgICAgICAgICAnZG93bmxvYWRlZCcgPT4gZmFsc2UsCiAgICAgICAgICAgIF07CiAgICAgICAgICAgIGZvcmVhY2ggKCRmaWxlcyBhcyAkZikgJGZpbGVzVG9EZWxldGVbXSA9ICRmOwogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSAkZSkgewogICAgICAgICAgICAkam9iWydmYWlsZWQnXSsrOwogICAgICAgICAgICAkam9iWydlcnJvcnMnXVtdID0gWydncm91cCcgPT4gJGtleSwgJ2Vycm9yJyA9PiAkZS0+Z2V0TWVzc2FnZSgpXTsKICAgICAgICB9CiAgICB9CgogICAgZm9yZWFjaCAoJGZpbGVzVG9EZWxldGUgYXMgJGYpIEB1bmxpbmsoJGYpOwogICAgJHRtcERpciA9ICRyb290IC4gJy9kYXRhL3RtcC8nIC4gJGpvYlsnaWQnXTsKICAgIGlmIChpc19kaXIoJHRtcERpcikpIEBybWRpcigkdG1wRGlyKTsKCiAgICAkam9iWydzdGF0dXMnXSA9ICRqb2JbJ291dHB1dHMnXSA/ICdkb25lJyA6ICdlcnJvcic7CiAgICAkam9iWydwaGFzZSddID0gJGpvYlsnb3V0cHV0cyddID8gJ2RvbmUnIDogJ2Vycm9yJzsKICAgICRqb2JbJ2N1cnJlbnQnXSA9ICcnOwogICAgaWYgKCEkam9iWydvdXRwdXRzJ10pICRqb2JbJ2Vycm9yJ10gPSAnS29pIFBERiB0YXl5YXIgbmFoaSBodWknOwogICAgZnFfam9iX3NhdmUoJHJvb3QsICRqb2IpOwp9CgovKiogQ2hvdGUgYmF0Y2hlcyBtZSBwcm9jZXNzIGthcnRhIGhhaTsgYmxvY2sgaG8gdG8gYXBuZSBhYXAgd2FpdCBrYXIga2UgcmVzdW1lLiAqLwpmdW5jdGlvbiBmcV9wcm9jZXNzX2FkdmFuY2Uoc3RyaW5nICRyb290LCBhcnJheSAmJGpvYiwgaW50ICRwZXJDYWxsID0gMSk6IHZvaWQKewogICAgaWYgKCRqb2JbJ3N0YXR1cyddICE9PSAncnVubmluZycpIHJldHVybjsKICAgIGZxX2Vuc3VyZV9kaXJzKCRyb290KTsKICAgICRub3cgPSB0aW1lKCk7CgogICAgLy8gQmxvY2sga2Egd2FpdCBraGF0YW0gaHVhPyBGcmVzaCBjaGFuY2UgZG8uCiAgICAkYmxvY2tlZFVudGlsID0gKGludCkoJGpvYlsnYmxvY2tlZFVudGlsJ10gPz8gMCk7CiAgICBpZiAoJGJsb2NrZWRVbnRpbCAmJiAkbm93ID49ICRibG9ja2VkVW50aWwpIHsKICAgICAgICAkam9iWydibG9ja2VkVW50aWwnXSA9IDA7CiAgICAgICAgJGpvYlsnY29ubkZhaWxzJ10gPSAwOwogICAgICAgICRqb2JbJ2JhdGNoRG9uZSddID0gMDsKICAgIH0KCiAgICAvLyBBYmhpIGJsb2NrIHlhIGNvb2xkb3duIGNoYWwgcmFoYSBoYWkg4oCUIHNpcmYgc3RhdHVzIHVwZGF0ZSwga29pIGRvd25sb2FkIG5haGkuCiAgICBpZiAoJG5vdyA8IChpbnQpKCRqb2JbJ2Jsb2NrZWRVbnRpbCddID8/IDApKSB7CiAgICAgICAgJGpvYlsncGhhc2UnXSA9ICdkb3dubG9hZGluZyc7CiAgICAgICAgJGpvYlsnY3VycmVudCddID0gJ0hvc3QgbmUgSVAgdGVtcG9yYXJpbHkgYmxvY2sga2l5YSDigJQgJyAuIGdtZGF0ZSgnSDppOnMnLCAoaW50KSRqb2JbJ2Jsb2NrZWRVbnRpbCddKSAuICcgVVRDIHBhciBhdXRvLXJlc3VtZSc7CiAgICAgICAgZnFfam9iX3NhdmUoJHJvb3QsICRqb2IpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICgkbm93IDwgKGludCkoJGpvYlsnY29vbGRvd25VbnRpbCddID8/IDApKSB7CiAgICAgICAgJGpvYlsncGhhc2UnXSA9ICdkb3dubG9hZGluZyc7CiAgICAgICAgJGpvYlsnY3VycmVudCddID0gJ0NoaG90YSBiYXRjaCBjb21wbGV0ZSDigJQgJyAuIGdtZGF0ZSgnSDppOnMnLCAoaW50KSRqb2JbJ2Nvb2xkb3duVW50aWwnXSkgLiAnIFVUQyBwYXIgYWdsYSBiYXRjaCc7CiAgICAgICAgZnFfam9iX3NhdmUoJHJvb3QsICRqb2IpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgICRqb2JbJ2Nvb2xkb3duVW50aWwnXSA9IDA7CiAgICAkam9iWydwaGFzZSddID0gJ2Rvd25sb2FkaW5nJzsKCiAgICAkdG1wRGlyID0gJHJvb3QgLiAnL2RhdGEvdG1wLycgLiAkam9iWydpZCddOwogICAgaWYgKCFpc19kaXIoJHRtcERpcikpIEBta2RpcigkdG1wRGlyLCAwNzc3LCB0cnVlKTsKCiAgICAkYmF0Y2hTaXplID0gbWF4KDEsIChpbnQpKCRqb2JbJ2JhdGNoU2l6ZSddID8/IEZRX0JBVENIX1NJWkUpKTsKICAgICRwcm9jZXNzZWQgPSAwOwogICAgJGNvdW50ID0gY291bnQoJGpvYlsnaXRlbXMnXSk7CiAgICBmb3IgKCRpID0gMDsgJGkgPCAkY291bnQgJiYgJHByb2Nlc3NlZCA8ICRwZXJDYWxsOyAkaSsrKSB7CiAgICAgICAgaWYgKCgkam9iWydpdGVtcyddWyRpXVsnc3RhdHVzJ10gPz8gJycpICE9PSAncGVuZGluZycpIGNvbnRpbnVlOwogICAgICAgICRwcm9jZXNzZWQrKzsKICAgICAgICAkaXRlbSA9ICYkam9iWydpdGVtcyddWyRpXTsKICAgICAgICAkam9iWydjdXJyZW50J10gPSAkaXRlbVsndGl0bGUnXSA/OiAkaXRlbVsndXJsJ107CiAgICAgICAgJGNvdW50ZWQgPSB0cnVlOwoKICAgICAgICB0cnkgewogICAgICAgICAgICAkZGV0YWlsID0gZnFfZGV0YWlsKCRyb290LCAkaXRlbVsndXJsJ10pOwogICAgICAgICAgICAkaXRlbVsndGl0bGUnXSA9ICRkZXRhaWxbJ3RpdGxlJ10gPz8gJyc7CgogICAgICAgICAgICAvLyBQREYgdmFyaWFudCBrbyBwcmVmZXJlbmNlIChpbWFnZSBzZSBwZWhsZSkuCiAgICAgICAgICAgICRkb3dubG9hZFVybCA9ICRkZXRhaWxbJ2Rvd25sb2FkJ10gPz8gJyc7CiAgICAgICAgICAgIGZvcmVhY2ggKChhcnJheSkoJGRldGFpbFsnZG93bmxvYWRzJ10gPz8gW10pIGFzICRjYW5kaWRhdGUpIHsKICAgICAgICAgICAgICAgICRjZSA9IHN0cnRvbG93ZXIocGF0aGluZm8ocGFyc2VfdXJsKChzdHJpbmcpJGNhbmRpZGF0ZSwgUEhQX1VSTF9QQVRIKSA/OiAnJywgUEFUSElORk9fRVhURU5TSU9OKSk7CiAgICAgICAgICAgICAgICBpZiAoJGNlID09PSAncGRmJykgeyAkZG93bmxvYWRVcmwgPSAoc3RyaW5nKSRjYW5kaWRhdGU7IGJyZWFrOyB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgICRleHQgPSBzdHJ0b2xvd2VyKHBhdGhpbmZvKHBhcnNlX3VybCgkZG93bmxvYWRVcmwsIFBIUF9VUkxfUEFUSCkgPzogJycsIFBBVEhJTkZPX0VYVEVOU0lPTikpOwogICAgICAgICAgICBpZiAoIWluX2FycmF5KCRleHQsIFsncGRmJywgJ2pwZycsICdqcGVnJywgJ3BuZyddLCB0cnVlKSkgJGV4dCA9ICdwZGYnOwogICAgICAgICAgICAkcmF3ID0gJHRtcERpciAuICcvJyAuIHN0cl9wYWQoKHN0cmluZykkaSwgNCwgJzAnLCBTVFJfUEFEX0xFRlQpIC4gJy4nIC4gJGV4dDsKICAgICAgICAgICAgJHNpemUgPSBmcV9kb3dubG9hZF9maWxlKCRkb3dubG9hZFVybCwgJHJhdyk7CgogICAgICAgICAgICBpZiAoJGV4dCAhPT0gJ3BkZicpIHsKICAgICAgICAgICAgICAgICRwZGYgPSBmcV9pbWFnZV9wZGYoJHJhdyk7CiAgICAgICAgICAgICAgICAkZmluYWwgPSAkdG1wRGlyIC4gJy8nIC4gc3RyX3BhZCgoc3RyaW5nKSRpLCA0LCAnMCcsIFNUUl9QQURfTEVGVCkgLiAnLnBkZic7CiAgICAgICAgICAgICAgICBmaWxlX3B1dF9jb250ZW50cygkZmluYWwsICRwZGYpOwogICAgICAgICAgICAgICAgQHVubGluaygkcmF3KTsKICAgICAgICAgICAgICAgIGlmICghZnFfcGRmX2lzX3ZhbGlkKCRmaW5hbCkpIHsKICAgICAgICAgICAgICAgICAgICBAdW5saW5rKCRmaW5hbCk7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IFJ1bnRpbWVFeGNlcHRpb24oJ0ltYWdlIHNlIGJhbmkgUERGIGFkaG9vcmkgaGFpJyk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAkaXRlbVsnZmlsZSddID0gJGZpbmFsOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKCFmcV9wZGZfaXNfdmFsaWQoJHJhdykpIHsKICAgICAgICAgICAgICAgICAgICBAdW5saW5rKCRyYXcpOwogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBSdW50aW1lRXhjZXB0aW9uKCdEb3dubG9hZCBraSBnYXlpIGZpbGUgUERGIG5haGkgaGFpIHlhIGFkaG9vcmkgaGFpJyk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAkaXRlbVsnZmlsZSddID0gJHJhdzsKICAgICAgICAgICAgfQogICAgICAgICAgICAkaXRlbVsnc3RhdHVzJ10gPSAnZG9uZSc7CiAgICAgICAgICAgICRpdGVtWydieXRlcyddID0gJHNpemU7CiAgICAgICAgICAgICRqb2JbJ2J5dGVzJ10gKz0gJHNpemU7CiAgICAgICAgICAgICRqb2JbJ2Nvbm5GYWlscyddID0gMDsKICAgICAgICAgICAgJGpvYlsnZG9uZSddKys7CiAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlICRlKSB7CiAgICAgICAgICAgICRtc2cgPSAkZS0+Z2V0TWVzc2FnZSgpOwoKICAgICAgICAgICAgLy8gQ29ubmVjdGlvbiByZWZ1c2UgcGFyIGl0ZW0gcGVuZGluZyByYWtobyB0YWFrZSBiYWFkIG1lIHJldHJ5IGhvLgogICAgICAgICAgICBpZiAoc3RyaXBvcygkbXNnLCAnQ29ubmVjdGlvbiByZWZ1c2VkJykgIT09IGZhbHNlIHx8IHN0cmlwb3MoJG1zZywgJ0hUVFAgMCcpICE9PSBmYWxzZSkgewogICAgICAgICAgICAgICAgJGNvdW50ZWQgPSBmYWxzZTsKICAgICAgICAgICAgICAgICRqb2JbJ2Nvbm5GYWlscyddID0gKGludCkoJGpvYlsnY29ubkZhaWxzJ10gPz8gMCkgKyAxOwogICAgICAgICAgICAgICAgaWYgKCRqb2JbJ2Nvbm5GYWlscyddID49IDIpIHsKICAgICAgICAgICAgICAgICAgICBmb3JlYWNoIChnbG9iKCR0bXBEaXIgLiAnLyonKSA/OiBbXSBhcyAkZikgQHVubGluaygkZik7CiAgICAgICAgICAgICAgICAgICAgQHJtZGlyKCR0bXBEaXIpOwogICAgICAgICAgICAgICAgICAgICRqb2JbJ2Jsb2NrZWRVbnRpbCddID0gJG5vdyArIEZRX0JMT0NLX0NPT0xET1dOOwogICAgICAgICAgICAgICAgICAgICRqb2JbJ2Nvb2xkb3duVW50aWwnXSA9IDA7CiAgICAgICAgICAgICAgICAgICAgJGpvYlsnYmF0Y2hEb25lJ10gPSAwOwogICAgICAgICAgICAgICAgICAgICRqb2JbJ2Vycm9yJ10gPSBudWxsOwogICAgICAgICAgICAgICAgICAgICRqb2JbJ2N1cnJlbnQnXSA9ICdIb3N0IG5lIElQIGJsb2NrIGtpeWEg4oCUIDMwIG1pbnV0ZSBiYWFkIGF1dG8tcmVzdW1lJzsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgJGpvYlsnY29vbGRvd25VbnRpbCddID0gJG5vdyArIEZRX1JFVFJZX0NPT0xET1dOOwogICAgICAgICAgICAgICAgICAgICRqb2JbJ2JhdGNoRG9uZSddID0gMDsKICAgICAgICAgICAgICAgICAgICAkam9iWydjdXJyZW50J10gPSAnQ29ubmVjdGlvbiByZWZ1c2VkIOKAlCAxIG1pbnV0ZSBiYWFkIGRvYmFyYSBrb3NoaXNoJzsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHVuc2V0KCRpdGVtKTsKICAgICAgICAgICAgICAgIGZxX2pvYl9zYXZlKCRyb290LCAkam9iKTsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgJGl0ZW1bJ3N0YXR1cyddID0gJ2Vycm9yJzsKICAgICAgICAgICAgJGpvYlsnZmFpbGVkJ10gPSAoaW50KSgkam9iWydmYWlsZWQnXSA/PyAwKSArIDE7CiAgICAgICAgICAgICRqb2JbJ2Vycm9ycyddW10gPSBbJ3VybCcgPT4gJGl0ZW1bJ3VybCddLCAnZXJyb3InID0+ICRtc2ddOwogICAgICAgICAgICAkam9iWydjb25uRmFpbHMnXSA9IDA7CiAgICAgICAgICAgICRqb2JbJ2RvbmUnXSsrOwogICAgICAgIH0KICAgICAgICB1bnNldCgkaXRlbSk7CgogICAgICAgIGlmICgkY291bnRlZCkgewogICAgICAgICAgICAkam9iWydiYXRjaERvbmUnXSA9IChpbnQpKCRqb2JbJ2JhdGNoRG9uZSddID8/IDApICsgMTsKICAgICAgICAgICAgaWYgKCRqb2JbJ2JhdGNoRG9uZSddID49ICRiYXRjaFNpemUpIHsKICAgICAgICAgICAgICAgICRqb2JbJ2Nvb2xkb3duVW50aWwnXSA9ICRub3cgKyBGUV9CQVRDSF9DT09MRE9XTjsKICAgICAgICAgICAgICAgICRqb2JbJ2JhdGNoRG9uZSddID0gMDsKICAgICAgICAgICAgICAgICRqb2JbJ2N1cnJlbnQnXSA9ICdCYXRjaCBjb21wbGV0ZSDigJQgMyBtaW51dGUgYmFhZCBhZ2xhIGJhdGNoJzsKICAgICAgICAgICAgICAgIGZxX2pvYl9zYXZlKCRyb290LCAkam9iKTsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmcV9qb2Jfc2F2ZSgkcm9vdCwgJGpvYik7CiAgICAgICAgaWYgKCRpICsgMSA8ICRjb3VudCkgdXNsZWVwKEZRX0lURU1fREVMQVlfVVMpOwogICAgfQoKICAgICRhbGxEb25lID0gdHJ1ZTsKICAgIGZvcmVhY2ggKCRqb2JbJ2l0ZW1zJ10gYXMgJGl0ZW0pIHsKICAgICAgICBpZiAoJGl0ZW1bJ3N0YXR1cyddID09PSAncGVuZGluZycpIHsgJGFsbERvbmUgPSBmYWxzZTsgYnJlYWs7IH0KICAgIH0KICAgIGlmICgkYWxsRG9uZSkgZnFfZmluaXNoX2pvYigkcm9vdCwgJGpvYik7Cn0KCmZ1bmN0aW9uIGZxX2NsZWFudXBfb2xkX291dHB1dHMoc3RyaW5nICRyb290KTogdm9pZAp7CiAgICAkZGlyID0gJHJvb3QgLiAnL2RhdGEvb3V0cHV0JzsKICAgIGlmICghaXNfZGlyKCRkaXIpKSByZXR1cm47CiAgICAkdHRsID0gbWF4KDEsIChpbnQpKGdldGVudignT1VUUFVUX1RUTF9IT1VSUycpID86IEZRX1RUTF9IT1VSUykpICogMzYwMDsKICAgICRub3cgPSB0aW1lKCk7CiAgICBmb3JlYWNoIChnbG9iKCRkaXIgLiAnLyoucGRmJykgPzogW10gYXMgJGZpbGUpIHsKICAgICAgICBpZiAoJG5vdyAtIGZpbGVtdGltZSgkZmlsZSkgPiAkdHRsKSBAdW5saW5rKCRmaWxlKTsKICAgIH0KfQo=
+<?php
+/** PHP job engine: chote batches + auto-resume (no exec/cron). */
+
+require_once __DIR__ . '/pdfmerge.php';
+require_once __DIR__ . '/site.php';
+require_once __DIR__ . '/http.php';
+
+define('FQ_TTL_HOURS', 24);
+define('FQ_ITEM_DELAY_US', 2000000);  // har fatwe ke beech 2s
+define('FQ_BATCH_SIZE', 10);          // har batch me 10 fatwe
+define('FQ_BATCH_COOLDOWN', 180);     // batch ke baad 3 minute
+define('FQ_BLOCK_COOLDOWN', 1800);    // connection refuse par 30 minute
+define('FQ_RETRY_COOLDOWN', 60);      // pehli refusal ke baad 1 minute
+
+function fq_ensure_dirs(string $root): void
+{
+    foreach (['data', 'data/jobs', 'data/output', 'data/tmp'] as $dir) {
+        $path = $root . '/' . $dir;
+        if (!is_dir($path)) @mkdir($path, 0777, true);
+    }
+}
+
+/** Adhoora/corrupt PDF pakadne ke liye: header + tail dono check. */
+function fq_pdf_is_valid(string $file): bool
+{
+    if (!is_file($file)) return false;
+    $size = filesize($file);
+    if ($size === false || $size < 64) return false;
+
+    $fp = @fopen($file, 'rb');
+    if (!$fp) return false;
+
+    $head = fread($fp, 5);
+    $tailOffset = $size > 4096 ? $size - 4096 : 0;
+    fseek($fp, $tailOffset);
+    $tail = fread($fp, $size - $tailOffset);
+    fclose($fp);
+
+    return strpos($head, '%PDF') === 0 && strpos($tail, '%%EOF') !== false;
+}
+
+function fq_sanitize(string $name, string $fallback = 'fatawa'): string
+{
+    $name = preg_replace('#[\\/:*?"<>|\n\r\t]+#', '-', $name);
+    $name = preg_replace('#\s+#', ' ', $name);
+    $name = trim($name, " .-\t\n\r\0\x0B");
+    $name = mb_substr($name, 0, 100);
+    return $name !== '' ? $name : $fallback;
+}
+
+function fq_job_path(string $root, string $id): string
+{
+    // id sirf hex hai — path traversal mumkin nahi
+    return $root . '/data/jobs/' . preg_replace('/[^a-zA-Z0-9_-]/', '', $id) . '.json';
+}
+
+function fq_job_save(string $root, array &$job): void
+{
+    $job['updatedAt'] = gmdate('c');
+    fq_ensure_dirs($root);
+    $path = fq_job_path($root, $job['id']);
+    $tmp = $path . '.tmp';
+    file_put_contents($tmp, json_encode($job, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+    rename($tmp, $path);
+}
+
+function fq_job_load(string $root, string $id): ?array
+{
+    $path = fq_job_path($root, $id);
+    if (!is_file($path)) return null;
+    $job = json_decode(file_get_contents($path), true);
+    return is_array($job) ? $job : null;
+}
+
+function fq_public_job(array $job): array
+{
+    $outputs = [];
+    foreach ($job['outputs'] ?? [] as $i => $o) {
+        $outputs[] = [
+            'index' => $i,
+            'name' => $o['name'],
+            'pages' => $o['pages'],
+            'bytes' => $o['bytes'],
+            'items' => $o['items'],
+            'category' => $o['category'] ?? null,
+            'url' => '/api/jobs/' . $job['id'] . '/download/' . $i,
+            'downloaded' => !empty($o['downloaded']) || empty($o['path']) || !is_file($o['path']),
+        ];
+    }
+    return [
+        'id' => $job['id'],
+        'status' => $job['status'],
+        'phase' => $job['phase'],
+        'total' => $job['total'],
+        'done' => $job['done'],
+        'failed' => $job['failed'],
+        'skipped' => (int)($job['skipped'] ?? 0),
+        'waitingUntil' => (int)max((int)($job['cooldownUntil'] ?? 0), (int)($job['blockedUntil'] ?? 0)),
+        'bytes' => $job['bytes'],
+        'current' => $job['current'],
+        'outputs' => $outputs,
+        'errors' => array_slice($job['errors'] ?? [], -20),
+        'error' => $job['error'] ?? null,
+        'startedAt' => $job['startedAt'],
+        'updatedAt' => $job['updatedAt'],
+    ];
+}
+
+function fq_detail(string $root, string $url): array
+{
+    fq_ensure_dirs($root);
+    $cacheFile = $root . '/data/details.json';
+    $cache = [];
+    if (is_file($cacheFile)) {
+        $cache = json_decode(file_get_contents($cacheFile), true) ?: [];
+    }
+    if (!empty($cache[$url]['download'])) return $cache[$url];
+
+    $html = fq_fetch_text($url);
+    $parsed = fq_parse_detail($html);
+    if (!$parsed['downloads']) throw new RuntimeException('is fatwe me download link nahi mila');
+    $record = [
+        'title' => $parsed['title'],
+        'download' => $parsed['downloads'][0],
+        'downloads' => $parsed['downloads'],
+        'at' => gmdate('c'),
+    ];
+    $cache[$url] = $record;
+    $tmp = $cacheFile . '.tmp';
+    file_put_contents($tmp, json_encode($cache, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+    @rename($tmp, $cacheFile);
+    return $record;
+}
+
+function fq_jpeg_info(string $bytes): ?array
+{
+    $len = strlen($bytes);
+    $i = 2;
+    while ($i < $len) {
+        if ($bytes[$i] !== "\xFF") { $i++; continue; }
+        while ($i < $len && $bytes[$i] === "\xFF") $i++;
+        if ($i >= $len) break;
+        $marker = ord($bytes[$i++]);
+        if ($marker === 0x01 || ($marker >= 0xD0 && $marker <= 0xD7)) continue;
+        if ($marker === 0xD8 || $marker === 0xD9 || $marker === 0xDA) break;
+        if ($i + 2 > $len) break;
+        $seglen = unpack('n', substr($bytes, $i, 2))[1];
+        if ($seglen < 2) break;
+        if (in_array($marker, [0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF], true)) {
+            if ($i + 8 > $len) return null;
+            $h = unpack('n', substr($bytes, $i + 3, 2))[1];
+            $w = unpack('n', substr($bytes, $i + 5, 2))[1];
+            $comps = ord($bytes[$i + 7]);
+            return [$w, $h, $comps];
+        }
+        $i += $seglen;
+    }
+    return null;
+}
+
+/** JPG/PNG fatwe ko bhi A4 PDF bana deta hai (GD zaroori nahi). */
+function fq_image_pdf(string $file): string
+{
+    $bytes = file_get_contents($file);
+    if ($bytes === false) throw new RuntimeException('Image nahi padhi gayi');
+
+    if (substr($bytes, 0, 2) === "\xFF\xD8") {
+        $info = fq_jpeg_info($bytes);
+        if (!$info) throw new RuntimeException('JPEG sample ghalat hai');
+        [$w, $h, $comps] = $info;
+        $jpeg = $bytes;
+    } elseif (substr($bytes, 0, 8) === "\x89PNG\r\n\x1a\n") {
+        if (!function_exists('imagecreatefrompng')) {
+            throw new RuntimeException('PNG ke liye GD extension chahiye (ya PDF version istemal karein)');
+        }
+        $im = @imagecreatefrompng($file);
+        if (!$im) throw new RuntimeException('PNG nahi khul saka');
+        if (function_exists('imagepalettetotruecolor')) imagepalettetotruecolor($im);
+        imagealphablending($im, false);
+        imagesavealpha($im, false);
+        ob_start();
+        imagejpeg($im, null, 88);
+        $jpeg = ob_get_clean();
+        imagedestroy($im);
+        $info = fq_jpeg_info($jpeg);
+        if (!$info) throw new RuntimeException('PNG convert nahi hua');
+        [$w, $h, $comps] = $info;
+    } else {
+        throw new RuntimeException('Sirf PDF/JPG/PNG support hain');
+    }
+
+    $colorSpace = $comps === 1 ? '/DeviceGray' : ($comps === 4 ? '/DeviceCMYK' : '/DeviceRGB');
+    $margin = PDF_MARGIN;
+    $scale = min((A4_W - 2 * $margin) / $w, (A4_H - 2 * $margin) / $h);
+    $tx = $margin + ((A4_W - 2 * $margin) - $scale * $w) / 2;
+    $ty = $margin + ((A4_H - 2 * $margin) - $scale * $h) / 2;
+    $content = sprintf("q %.4f 0 0 %.4f %.4f %.4f cm /Im0 Do Q\n", $scale, $scale, $tx, $ty);
+
+    $objects = [
+        1 => '<< /Type /Catalog /Pages 2 0 R >>',
+        2 => '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+        3 => '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' . A4_W . ' ' . A4_H . '] '
+            . '/Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>',
+        4 => '<< /Type /XObject /Subtype /Image /Width ' . $w . ' /Height ' . $h
+            . ' /ColorSpace ' . $colorSpace . ' /BitsPerComponent 8 /Filter /DCTDecode /Length ' . strlen($jpeg)
+            . " >>\nstream\n" . $jpeg . "\nendstream",
+        5 => '<< /Length ' . strlen($content) . " >>\nstream\n" . $content . 'endstream',
+    ];
+    return pm_write_pdf($objects);
+}
+
+function fq_create_job(string $root, array $urls, string $mode, string $name): array
+{
+    fq_ensure_dirs($root);
+    $id = bin2hex(random_bytes(6));
+    $items = [];
+    foreach ($urls as $url) {
+        $items[] = [
+            'url' => $url,
+            'title' => '',
+            'category' => fq_category_from_url($url),
+            'status' => 'pending',
+        ];
+    }
+    $job = [
+        'id' => $id,
+        'status' => 'running',
+        'phase' => 'starting',
+        'total' => count($items),
+        'done' => 0,
+        'failed' => 0,
+        'skipped' => 0,
+        'connFails' => 0,
+        'batchSize' => FQ_BATCH_SIZE,
+        'batchDone' => 0,
+        'cooldownUntil' => 0,
+        'blockedUntil' => 0,
+        'bytes' => 0,
+        'current' => '',
+        'outputs' => [],
+        'errors' => [],
+        'error' => null,
+        'mode' => $mode,
+        'name' => $name,
+        'items' => $items,
+        'startedAt' => gmdate('c'),
+        'updatedAt' => gmdate('c'),
+    ];
+    fq_job_save($root, $job);
+    return $job;
+}
+
+function fq_finish_job(string $root, array &$job): void
+{
+    $job['phase'] = 'merging';
+    fq_job_save($root, $job);
+
+    $groups = [];
+    foreach ($job['items'] as $item) {
+        if ($item['status'] !== 'done' || empty($item['file'])) continue;
+        $key = $job['mode'] === 'per-category'
+            ? ($item['category'] ?: 'mutafariq')
+            : fq_sanitize($job['name'], 'fatawa');
+        $groups[$key][] = $item;
+    }
+
+    $filesToDelete = [];
+    foreach ($groups as $key => $items) {
+        $files = [];
+        $bad = [];
+        foreach ($items as $it) {
+            $f = (string)($it['file'] ?? '');
+            if ($f !== '' && fq_pdf_is_valid($f)) {
+                $files[] = $f;
+                continue;
+            }
+            if ($f !== '' && is_file($f)) $filesToDelete[] = $f;
+            $bad[] = basename($f !== '' ? $f : (string)($it['url'] ?? 'item'));
+        }
+        if ($bad) {
+            $job['skipped'] = (int)($job['skipped'] ?? 0) + count($bad);
+            $job['errors'][] = [
+                'group' => $key,
+                'error' => 'Kharab/adhoori file(s) skip ki gayi: ' . implode(', ', array_slice($bad, 0, 5)),
+            ];
+        }
+        if (!$files) {
+            $job['failed']++;
+            continue;
+        }
+        try {
+            $merged = pm_merge($files);
+            $base = fq_sanitize((string)$key, 'fatawa');
+            $fileName = $base . '.pdf';
+            $path = $root . '/data/output/' . $base . '-' . substr($job['id'], -6) . '.pdf';
+            file_put_contents($path, $merged['pdf']);
+            $job['outputs'][] = [
+                'name' => $fileName,
+                'path' => $path,
+                'pages' => $merged['pages'],
+                'bytes' => strlen($merged['pdf']),
+                'items' => count($files),
+                'category' => $job['mode'] === 'per-category' ? $key : null,
+                'downloaded' => false,
+            ];
+            foreach ($files as $f) $filesToDelete[] = $f;
+        } catch (Throwable $e) {
+            $job['failed']++;
+            $job['errors'][] = ['group' => $key, 'error' => $e->getMessage()];
+        }
+    }
+
+    foreach ($filesToDelete as $f) @unlink($f);
+    $tmpDir = $root . '/data/tmp/' . $job['id'];
+    if (is_dir($tmpDir)) @rmdir($tmpDir);
+
+    $job['status'] = $job['outputs'] ? 'done' : 'error';
+    $job['phase'] = $job['outputs'] ? 'done' : 'error';
+    $job['current'] = '';
+    if (!$job['outputs']) $job['error'] = 'Koi PDF tayyar nahi hui';
+    fq_job_save($root, $job);
+}
+
+/** Chote batches me process karta hai; block ho to apne aap wait kar ke resume. */
+function fq_process_advance(string $root, array &$job, int $perCall = 1): void
+{
+    if ($job['status'] !== 'running') return;
+    fq_ensure_dirs($root);
+    $now = time();
+
+    // Block ka wait khatam hua? Fresh chance do.
+    $blockedUntil = (int)($job['blockedUntil'] ?? 0);
+    if ($blockedUntil && $now >= $blockedUntil) {
+        $job['blockedUntil'] = 0;
+        $job['connFails'] = 0;
+        $job['batchDone'] = 0;
+    }
+
+    // Abhi block ya cooldown chal raha hai — sirf status update, koi download nahi.
+    if ($now < (int)($job['blockedUntil'] ?? 0)) {
+        $job['phase'] = 'downloading';
+        $job['current'] = 'Host ne IP temporarily block kiya — ' . gmdate('H:i:s', (int)$job['blockedUntil']) . ' UTC par auto-resume';
+        fq_job_save($root, $job);
+        return;
+    }
+    if ($now < (int)($job['cooldownUntil'] ?? 0)) {
+        $job['phase'] = 'downloading';
+        $job['current'] = 'Chhota batch complete — ' . gmdate('H:i:s', (int)$job['cooldownUntil']) . ' UTC par agla batch';
+        fq_job_save($root, $job);
+        return;
+    }
+    $job['cooldownUntil'] = 0;
+    $job['phase'] = 'downloading';
+
+    $tmpDir = $root . '/data/tmp/' . $job['id'];
+    if (!is_dir($tmpDir)) @mkdir($tmpDir, 0777, true);
+
+    $batchSize = max(1, (int)($job['batchSize'] ?? FQ_BATCH_SIZE));
+    $processed = 0;
+    $count = count($job['items']);
+    for ($i = 0; $i < $count && $processed < $perCall; $i++) {
+        if (($job['items'][$i]['status'] ?? '') !== 'pending') continue;
+        $processed++;
+        $item = &$job['items'][$i];
+        $job['current'] = $item['title'] ?: $item['url'];
+        $counted = true;
+
+        try {
+            $detail = fq_detail($root, $item['url']);
+            $item['title'] = $detail['title'] ?? '';
+
+            // PDF variant ko preference (image se pehle).
+            $downloadUrl = $detail['download'] ?? '';
+            foreach ((array)($detail['downloads'] ?? []) as $candidate) {
+                $ce = strtolower(pathinfo(parse_url((string)$candidate, PHP_URL_PATH) ?: '', PATHINFO_EXTENSION));
+                if ($ce === 'pdf') { $downloadUrl = (string)$candidate; break; }
+            }
+
+            $ext = strtolower(pathinfo(parse_url($downloadUrl, PHP_URL_PATH) ?: '', PATHINFO_EXTENSION));
+            if (!in_array($ext, ['pdf', 'jpg', 'jpeg', 'png'], true)) $ext = 'pdf';
+            $raw = $tmpDir . '/' . str_pad((string)$i, 4, '0', STR_PAD_LEFT) . '.' . $ext;
+            $size = fq_download_file($downloadUrl, $raw);
+
+            if ($ext !== 'pdf') {
+                $pdf = fq_image_pdf($raw);
+                $final = $tmpDir . '/' . str_pad((string)$i, 4, '0', STR_PAD_LEFT) . '.pdf';
+                file_put_contents($final, $pdf);
+                @unlink($raw);
+                if (!fq_pdf_is_valid($final)) {
+                    @unlink($final);
+                    throw new RuntimeException('Image se bani PDF adhoori hai');
+                }
+                $item['file'] = $final;
+            } else {
+                if (!fq_pdf_is_valid($raw)) {
+                    @unlink($raw);
+                    throw new RuntimeException('Download ki gayi file PDF nahi hai ya adhoori hai');
+                }
+                $item['file'] = $raw;
+            }
+            $item['status'] = 'done';
+            $item['bytes'] = $size;
+            $job['bytes'] += $size;
+            $job['connFails'] = 0;
+            $job['done']++;
+        } catch (Throwable $e) {
+            $msg = $e->getMessage();
+
+            // Connection refuse par item pending rakho taake baad me retry ho.
+            if (stripos($msg, 'Connection refused') !== false || stripos($msg, 'HTTP 0') !== false) {
+                $counted = false;
+                $job['connFails'] = (int)($job['connFails'] ?? 0) + 1;
+                if ($job['connFails'] >= 2) {
+                    foreach (glob($tmpDir . '/*') ?: [] as $f) @unlink($f);
+                    @rmdir($tmpDir);
+                    $job['blockedUntil'] = $now + FQ_BLOCK_COOLDOWN;
+                    $job['cooldownUntil'] = 0;
+                    $job['batchDone'] = 0;
+                    $job['error'] = null;
+                    $job['current'] = 'Host ne IP block kiya — 30 minute baad auto-resume';
+                } else {
+                    $job['cooldownUntil'] = $now + FQ_RETRY_COOLDOWN;
+                    $job['batchDone'] = 0;
+                    $job['current'] = 'Connection refused — 1 minute baad dobara koshish';
+                }
+                unset($item);
+                fq_job_save($root, $job);
+                return;
+            }
+
+            $item['status'] = 'error';
+            $job['failed'] = (int)($job['failed'] ?? 0) + 1;
+            $job['errors'][] = ['url' => $item['url'], 'error' => $msg];
+            $job['connFails'] = 0;
+            $job['done']++;
+        }
+        unset($item);
+
+        if ($counted) {
+            $job['batchDone'] = (int)($job['batchDone'] ?? 0) + 1;
+            if ($job['batchDone'] >= $batchSize) {
+                $job['cooldownUntil'] = $now + FQ_BATCH_COOLDOWN;
+                $job['batchDone'] = 0;
+                $job['current'] = 'Batch complete — 3 minute baad agla batch';
+                fq_job_save($root, $job);
+                return;
+            }
+        }
+        fq_job_save($root, $job);
+        if ($i + 1 < $count) usleep(FQ_ITEM_DELAY_US);
+    }
+
+    $allDone = true;
+    foreach ($job['items'] as $item) {
+        if ($item['status'] === 'pending') { $allDone = false; break; }
+    }
+    if ($allDone) fq_finish_job($root, $job);
+}
+
+function fq_cleanup_old_outputs(string $root): void
+{
+    $dir = $root . '/data/output';
+    if (!is_dir($dir)) return;
+    $ttl = max(1, (int)(getenv('OUTPUT_TTL_HOURS') ?: FQ_TTL_HOURS)) * 3600;
+    $now = time();
+    foreach (glob($dir . '/*.pdf') ?: [] as $file) {
+        if ($now - filemtime($file) > $ttl) @unlink($file);
+    }
+}

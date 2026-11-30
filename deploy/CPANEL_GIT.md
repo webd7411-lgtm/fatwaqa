@@ -1,1 +1,155 @@
-IyBHaXRIdWIg4oaSIGNQYW5lbCAodGVybWluYWwgc2UgY2xvbmUpIOKAlCBGYXR3YVFBCgpZZSBndWlkZSB1bmtlIGxpeWUgaGFpIGpvIGNQYW5lbCBtZSAqKlRlcm1pbmFsKiogdXNlIGthcmtlIEdpdEh1YiBzZSBjbG9uZSBrYXJuYSBjaGFodGUgaGFpbi4KCioqUmVwbyBsYXlvdXQgKHB1c2ggdG9vbCBuZSB5YWhpIGJhbmF5YSBoYWkpOioqCgpgYGAKcmVwbyByb290LwrilJzilIDilIAgaW5kZXguaHRtbCAgICAgICAgIOKGkCBVSSAoc3RhdGljLCBzZWVkaGEgQXBhY2hlIHNlcnZlIGthcnRhIGhhaSkK4pSc4pSA4pSAIGNhdGFsb2cuanNvbiAgICAgICDihpAgY2F0YWxvZyBmYWxsYmFjayAoYWdhciAvYXBpL2NhdGFsb2cgbmEgY2hhbGUpCuKUnOKUgOKUgCBzdHlsZS5jc3MsIGFwcC5qcywgc3cuanMsIGljb25zLi4uICDihpAgc3RhdGljIGFzc2V0cyAocm9vdCBtZSBiaGkpCuKUnOKUgOKUgCBpbmRleC5waHAgICAgICAgICAg4oaQIFBIUCBiYWNrZW5kICgvYXBpLyopCuKUnOKUgOKUgCAuaHRhY2Nlc3MgICAgICAgICAg4oaQIFVSTCByZXdyaXRlCuKUlOKUgOKUgCBmYXR3YXFhLwogICAg4pSc4pSA4pSAIGRhdGEvY2F0YWxvZy5qc29uCiAgICDilJzilIDilIAgZGF0YS9kZXRhaWxzLmpzb24KICAgIOKUnOKUgOKUgCBsaWIvICAgICAgICAgICAg4oaQIHBkZm1lcmdlLCBqb2IsIHNpdGUsIGh0dHAKICAgIOKUlOKUgOKUgCBwdWJsaWMvICAgICAgICAg4oaQIFVJLCBDU1MsIEpTLCBpY29ucywgUFdBCmBgYAoKSXNrYSBmYWlkYTogKipjbG9uZSBrYXJ0ZSBoaSBkb2N1bWVudCByb290IG1lIGBpbmRleC5waHBgIGhhaSoqIOKAlCBjUGFuZWwgbWUgZG9jdW1lbnQgcm9vdCBiYWRhbG5lIGtpIHphcnVyYXQgbmFoaS4KCi0tLQoKIyMgMS4gQ29kZSBHaXRIdWIgcGFyIGJoZWplaW4gKHBob25lIHNlKQoKUmVwbyBwZWhsZSBzZSBiYW5pIGh1aSBoYWkuIFVzbWUgam8gYmhpIGNvZGUgaGFpLCBuYXlhIHBhY2thZ2UgdXNpIG1lIGFkZC9vdmVyd3JpdGUgaG8gamF5ZWdhLgoKYGBgYmFzaApjZCB+L3Byb2plY3RzL2ZhdHdhcWEKR0lUSFVCX1RPS0VOPWdocF94eHh4eHh4eCBub2RlIHRvb2xzL3B1c2gtZ2l0aHViLXBocC5qcyBBQVBLQV9VU0VSTkFNRS9BQVBLQV9SRVBPCmBgYAoKUGVobGUgZGVraG5hIGhvIGthdW4gc2kgZmlsZXMgamF5ZW5naToKCmBgYGJhc2gKbm9kZSB0b29scy9wdXNoLWdpdGh1Yi1waHAuanMgQUFQS0FfVVNFUk5BTUUvQUFQS0FfUkVQTyAtLWRyeS1ydW4KYGBgCgo+IFRva2VuOiBHaXRIdWIg4oaSIFNldHRpbmdzIOKGkiBEZXZlbG9wZXIgc2V0dGluZ3Mg4oaSIFBlcnNvbmFsIGFjY2VzcyB0b2tlbnMg4oaSIFRva2VucyAoY2xhc3NpYykg4oaSIGByZXBvYCBzY29wZS4KCi0tLQoKIyMgMi4gY1BhbmVsIFRlcm1pbmFsIHNlIGNsb25lCgpjUGFuZWwg4oaSICoqQWR2YW5jZWQg4oaSIFRlcm1pbmFsKioga2hvbGVpbjoKCmBgYGJhc2gKY2Qgfi9wdWJsaWNfaHRtbAoKIyBhZ2FyIHBlaGxlIHNlICdmYXR3YScgZm9sZGVyIGhhaSB0byBzYWZldHkga2UgbGl5ZSByZW5hbWUga2FyIGRlaW4KWyAtZCBmYXR3YSBdICYmIG12IGZhdHdhIGZhdHdhLW9sZC0kKGRhdGUgKyVGKQoKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS9BQVBLQV9VU0VSTkFNRS9BQVBLQV9SRVBPLmdpdCBmYXR3YQpjZCBmYXR3YQpscyAtbGEKYGBgCgpBYXBrbyBgaW5kZXgucGhwYCwgYC5odGFjY2Vzc2AgYXVyIGBmYXR3YXFhL2AgZGlraGVpbiBjaGFoaXllLgoKIGFnYXIgcHVyYW5hIGBpbmRleC5odG1sYCByb290IG1lIGhhaSB0byBkZWxldGUga2FyIGRlaW4gKHdhcm4gQXBhY2hlIHVzYXkgcGVobGUgZGlraGEgc2FrdGEgaGFpKToKCmBgYGJhc2gKcm0gLWYgaW5kZXguaHRtbApgYGAKCi0tLQoKIyMgMy4gUGVybWlzc2lvbnMgKHNpcmYgaXMgcHJvamVjdCBrZSBhbmRhcikKCmBgYGJhc2gKY2Qgfi9wdWJsaWNfaHRtbC9mYXR3YQoKbWtkaXIgLXAgZmF0d2FxYS9kYXRhL2pvYnMgZmF0d2FxYS9kYXRhL291dHB1dCBmYXR3YXFhL2RhdGEvdG1wCgpjaG1vZCA2NDQgaW5kZXgucGhwIC5odGFjY2VzcwpmaW5kIGZhdHdhcWEgLXR5cGUgZiAtZXhlYyBjaG1vZCA2NDQge30gXDsKZmluZCBmYXR3YXFhIC10eXBlIGQgLWV4ZWMgY2htb2QgNzU1IHt9IFw7CmNobW9kIDc3NSBmYXR3YXFhL2RhdGEgZmF0d2FxYS9kYXRhL2pvYnMgZmF0d2FxYS9kYXRhL291dHB1dCBmYXR3YXFhL2RhdGEvdG1wCmBgYAoKIyMjIEt5YSBpcyBzZSBkb29zcmUgY1BhbmVsIHNvZnR3YXJlIHBhciBhc2FyIGhvZ2E/CgoqKk5haGkuKiogcmVhc29uczoKCi0gWWUgY29tbWFuZHMgc2lyZiBgfi9wdWJsaWNfaHRtbC9mYXR3YWAga2UgYW5kYXIgY2hhbCByYWhpIGhhaW4uCi0gY1BhbmVsIHRlcm1pbmFsIGFhcCBrZSAqKmFwbmUgdXNlcioqIHNlIGNoYWx0YSBoYWkgKHJvb3QgbmFoaSkg4oCUIGVtYWlsLCBkYXRhYmFzZXMsIGNyb24sIGRvb3NyZSBkb21haW5zIHlhIGNQYW5lbCBraHVkIGFmZmVjdCBuYWhpIGhvdGUuCi0gYHB1YmxpY19odG1sYCB5YSBhcG5lIGhvbWUgZGlyZWN0b3J5IHBhciBgY2htb2RgICoqbWF0IGthcmVpbioqIOKAlCBiYXMgcHJvamVjdCBmb2xkZXIgcGFyIGthcmVpbi4KLSBgZmF0d2Etb2xkLS4uLmAgYmFja3VwIGZvbGRlciBrbyBjaGhvb3QgZGVuYTsgdXNrYSBwZXJtaXNzaW9uIGNoYW5nZSBuYWhpIGtpeWEuCgotLS0KCiMjIDQuIFBIUCBzZXR0aW5ncyAoY1BhbmVsIFVJKQoKY1BhbmVsIOKGkiAqKlNlbGVjdCBQSFAgVmVyc2lvbioqOgoKLSBQSFAgKio4LjArKioKLSBUaWNrczogYGN1cmxgLCBganNvbmAsIGBtYnN0cmluZ2AgKGBnZGAgb3B0aW9uYWwpCgpLb2kgTm9kZS9Db21wb3Nlci9xcGRmL2V4ZWMgbmFoaSBjaGFoaXllLgoKLS0tCgojIyA1LiBTU0wgKyB0ZXN0CgpjUGFuZWwg4oaSICoqU1NML1RMUyBTdGF0dXMqKiDihpIgZG9tYWluIHNlbGVjdCDihpIgKipSdW4gQXV0b1NTTCoqLgoKUGhpciBicm93c2VyIG1lOgoKYGBgCmh0dHBzOi8vZmF0d2EuYWFwa2Vkb21haW4uY29tL2FwaS9zdGF0dXMKYGBgCgpFeHBlY3RlZDoKCmBgYGpzb24KeyJvayI6dHJ1ZSwiY2F0YWxvZyI6eyJ0b3RhbCI6MTM1MTIsImNhdGVnb3JpZXMiOjQzfSwuLi59CmBgYAoKQXVyOgoKYGBgCmh0dHBzOi8vZmF0d2EuYWFwa2Vkb21haW4uY29tLwpgYGAKCkFwcCBraHVsIGpheWVnYS4KCi0tLQoKIyMgNi4gRnV0dXJlIHVwZGF0ZXMKClBob25lIHNlIG5heWEgY29kZSBwdXNoIGthcmVpbiwgcGhpciBjUGFuZWwgdGVybWluYWwgbWU6CgpgYGBiYXNoCmNkIH4vcHVibGljX2h0bWwvZmF0d2EKZ2l0IHB1bGwKYGBgCgpBZ2FyIG5heWkgZm9sZGVycyBhYXllaW4gdG8gcGVybWlzc2lvbnMgd2FsaSAzLWxpbmUgY29tbWFuZCBkb2JhcmEgY2hhbGF5ZWluLgoKLS0tCgojIyBUcm91Ymxlc2hvb3RpbmcKCnwgTWFzbGEgfCBGaXggfAp8LS0tfC0tLXwKfCBQdXJhbmEgcGxhY2Vob2xkZXIgZGlraGUgfCBSb290IGBpbmRleC5odG1sYCBoYW1hcmkgVUkgY29weSBoYWk7IHVzYXkgZGVsZXRlIG5hIGthcmVpbi4gUHVyYW5hIGNQYW5lbCBwbGFjZWhvbGRlciBhbGFnIGhvdGEgaGFpIHwKfCA0MDMgLyBGb3JiaWRkZW4gLyByb290IGRvd25sb2FkIHwgYC5odGFjY2Vzc2AgbWUgYERpcmVjdG9yeUluZGV4IGluZGV4Lmh0bWwgaW5kZXgucGhwYCBob25hIGNoYWhpeWUgYXVyIGBSZXdyaXRlUnVsZSBeJCBpbmRleC5waHAgW0xdYCAqKm5haGkqKiBob25hIGNoYWhpeWUuIFJvb3Qgc3RhdGljIGBpbmRleC5odG1sYCBzZSBzZXJ2ZSBob3RhIGhhaTsgYC9hcGkvKmAgUEhQIGtvIGphdGEgaGFpIHwKfCA0MDQgb24gYC9hcGkvc3RhdHVzYCB8IGAuaHRhY2Nlc3NgIHByZXNlbnQ/IG1vZF9yZXdyaXRlIG9uPyBgL2luZGV4LnBocC9hcGkvc3RhdHVzYCB0cnkga2FyZWluIHwKfCA1MDAgfCBjUGFuZWwg4oaSIEVycm9yIExvZyB8CnwgUGVybWlzc2lvbiBkZW5pZWQgfCBgZmF0d2FxYS9kYXRhLypgIGtvIDc3NSBrYXJlaW4gfAp8IEdpdCBwdWxsIGNvbmZsaWN0IHwgYGdpdCBzdGF0dXNgOyBsb2NhbCBjaGFuZ2VzIGhvIHRvIGBnaXQgY2hlY2tvdXQgLS0gLmAgcGhpciBwdWxsIHwKfCBEb3dubG9hZCBrZSBiYWFkIDQxMCB8IEZpbGUgYWxyZWFkeSBkZWxldGUg4oCUIGRvYmFyYSBQREYgYmFuYXllaW4gfAp8IGBDb25uZWN0aW9uIHJlZnVzZWRgIC8gYEhUVFAgMGAgfCBgaHR0cC5waHBgIElQdjQgZm9yY2UgKyByZXRyaWVzOyBgam9iLnBocGAgMTAtZmF0d2EgYmF0Y2hlcyArIDMgbWluIGNvb2xkb3duICsgYmxvY2sgcGFyIDMwIG1pbiBhdXRvLXJlc3VtZSB8CnwgYFBERiBwYXJzZSBuYWhpIGh1YTogMDBOTi5wZGZgIHwgYGpvYi5waHBgIGFiIGFkaG9vcmkgZmlsZSBza2lwIGthciBrZSBiYWFraSBzZSBQREYgYmFuYXRhIGhhaSAoYHNraXBwZWRgIGNvdW50IGRpa2hheWVpbikgfAo=
+# GitHub → cPanel (terminal se clone) — FatwaQA
+
+Ye guide unke liye hai jo cPanel me **Terminal** use karke GitHub se clone karna chahte hain.
+
+**Repo layout (push tool ne yahi banaya hai):**
+
+```
+repo root/
+├── index.html         ← UI (static, seedha Apache serve karta hai)
+├── catalog.json       ← catalog fallback (agar /api/catalog na chale)
+├── style.css, app.js, sw.js, icons...  ← static assets (root me bhi)
+├── index.php          ← PHP backend (/api/*)
+├── .htaccess          ← URL rewrite
+└── fatwaqa/
+    ├── data/catalog.json
+    ├── data/details.json
+    ├── lib/            ← pdfmerge, job, site, http
+    └── public/         ← UI, CSS, JS, icons, PWA
+```
+
+Iska faida: **clone karte hi document root me `index.php` hai** — cPanel me document root badalne ki zarurat nahi.
+
+---
+
+## 1. Code GitHub par bhejein (phone se)
+
+Repo pehle se bani hui hai. Usme jo bhi code hai, naya package usi me add/overwrite ho jayega.
+
+```bash
+cd ~/projects/fatwaqa
+GITHUB_TOKEN=ghp_xxxxxxxx node tools/push-github-php.js AAPKA_USERNAME/AAPKA_REPO
+```
+
+Pehle dekhna ho kaun si files jayengi:
+
+```bash
+node tools/push-github-php.js AAPKA_USERNAME/AAPKA_REPO --dry-run
+```
+
+> Token: GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → `repo` scope.
+
+---
+
+## 2. cPanel Terminal se clone
+
+cPanel → **Advanced → Terminal** kholein:
+
+```bash
+cd ~/public_html
+
+# agar pehle se 'fatwa' folder hai to safety ke liye rename kar dein
+[ -d fatwa ] && mv fatwa fatwa-old-$(date +%F)
+
+git clone https://github.com/AAPKA_USERNAME/AAPKA_REPO.git fatwa
+cd fatwa
+ls -la
+```
+
+Aapko `index.php`, `.htaccess` aur `fatwaqa/` dikhein chahiye.
+
+ agar purana `index.html` root me hai to delete kar dein (warn Apache usay pehle dikha sakta hai):
+
+```bash
+rm -f index.html
+```
+
+---
+
+## 3. Permissions (sirf is project ke andar)
+
+```bash
+cd ~/public_html/fatwa
+
+mkdir -p fatwaqa/data/jobs fatwaqa/data/output fatwaqa/data/tmp
+
+chmod 644 index.php .htaccess
+find fatwaqa -type f -exec chmod 644 {} \;
+find fatwaqa -type d -exec chmod 755 {} \;
+chmod 775 fatwaqa/data fatwaqa/data/jobs fatwaqa/data/output fatwaqa/data/tmp
+```
+
+### Kya is se doosre cPanel software par asar hoga?
+
+**Nahi.** reasons:
+
+- Ye commands sirf `~/public_html/fatwa` ke andar chal rahi hain.
+- cPanel terminal aap ke **apne user** se chalta hai (root nahi) — email, databases, cron, doosre domains ya cPanel khud affect nahi hote.
+- `public_html` ya apne home directory par `chmod` **mat karein** — bas project folder par karein.
+- `fatwa-old-...` backup folder ko chhoot dena; uska permission change nahi kiya.
+
+---
+
+## 4. PHP settings (cPanel UI)
+
+cPanel → **Select PHP Version**:
+
+- PHP **8.0+**
+- Ticks: `curl`, `json`, `mbstring` (`gd` optional)
+
+Koi Node/Composer/qpdf/exec nahi chahiye.
+
+---
+
+## 5. SSL + test
+
+cPanel → **SSL/TLS Status** → domain select → **Run AutoSSL**.
+
+Phir browser me:
+
+```
+https://fatwa.aapkedomain.com/api/status
+```
+
+Expected:
+
+```json
+{"ok":true,"catalog":{"total":13512,"categories":43},...}
+```
+
+Aur:
+
+```
+https://fatwa.aapkedomain.com/
+```
+
+App khul jayega.
+
+---
+
+## 6. Future updates
+
+Phone se naya code push karein, phir cPanel terminal me:
+
+```bash
+cd ~/public_html/fatwa
+git pull
+```
+
+Agar nayi folders aayein to permissions wali 3-line command dobara chalayein.
+
+---
+
+## Troubleshooting
+
+| Masla | Fix |
+|---|---|
+| Purana placeholder dikhe | Root `index.html` hamari UI copy hai; usay delete na karein. Purana cPanel placeholder alag hota hai |
+| 403 / Forbidden / root download | `.htaccess` me `DirectoryIndex index.html index.php` hona chahiye aur `RewriteRule ^$ index.php [L]` **nahi** hona chahiye. Root static `index.html` se serve hota hai; `/api/*` PHP ko jata hai |
+| 404 on `/api/status` | `.htaccess` present? mod_rewrite on? `/index.php/api/status` try karein |
+| 500 | cPanel → Error Log |
+| Permission denied | `fatwaqa/data/*` ko 775 karein |
+| Git pull conflict | `git status`; local changes ho to `git checkout -- .` phir pull |
+| Download ke baad 410 | File already delete — dobara PDF banayein |
+| `Connection refused` / `HTTP 0` | `http.php` IPv4 force + retries; `job.php` 10-fatwa batches + 3 min cooldown + block par 30 min auto-resume |
+| `PDF parse nahi hua: 00NN.pdf` | `job.php` ab adhoori file skip kar ke baaki se PDF banata hai (`skipped` count dikhayein) |
